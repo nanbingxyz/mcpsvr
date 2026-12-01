@@ -1857,5 +1857,17 @@
       "https://connect.viasocket.com/mcp"
     ],
     "homepage": "https://viasocket.com/"
+  },
+  {
+    "name": "ilolink",
+    "key": "ilolink",
+    "description": "Publish documents (Markdown, HTML, PDF, images) to shareable links with read analytics, and read or write a shared team registry of skills, specs, plans and runbooks. Hosted server; sign in with OAuth. Free for one person.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.ilolink.com/mcp"
+    ],
+    "homepage": "https://ilolink.com/mcp"
   }
 ]
