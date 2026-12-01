@@ -1857,5 +1857,12 @@
       "https://connect.viasocket.com/mcp"
     ],
     "homepage": "https://viasocket.com/"
+  },
+  {
+    "name": "Weeple Logistics Tools",
+    "key": "WeepleLogistics",
+    "description": "217 free logistics calculators (CFT, CBM, volumetric and chargeable weight, truck and part-load freight, container loading, Indian customs duty, GST), India pincode search and prefilled transport quote links. Hosted remote MCP, read-only, no API key or sign-in.",
+    "url": "https://www.weeple.in/mcp",
+    "homepage": "https://www.weeple.in/tools/mcp-server"
   }
 ]
