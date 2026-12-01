@@ -1857,5 +1857,17 @@
       "https://connect.viasocket.com/mcp"
     ],
     "homepage": "https://viasocket.com/"
+  },
+  {
+    "name": "kosa8",
+    "key": "kosa8",
+    "description": "Run commands, code, builds and servers in sealed kosa8 Cloud microVM sandboxes: files, preview URLs, snapshots and forks, with egress rules enforced on the host and a signed audit log. Hosted server; sign in with OAuth. Free Starter tier, no card.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://api.kosa8.com/mcp"
+    ],
+    "homepage": "https://kosa8.com"
   }
 ]
