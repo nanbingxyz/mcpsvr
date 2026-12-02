@@ -629,6 +629,18 @@
     "homepage": "https://fork.zone/from/mcpsvr"
   },
   {
+    "name": "Frank AI Researcher",
+    "key": "FrankAIResearcher",
+    "description": "AI-moderated voice interviews with your own customers: create a research study, edit and publish it, then list and read the interviews. 50+ languages. Hosted server; sign in with OAuth. Free plan with 60 voice minutes a month.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://api.hifrank.ai/mcp"
+    ],
+    "homepage": "https://www.hifrank.ai/?utm_source=mcpsvr&utm_medium=directory&utm_campaign=mcp"
+  },
+  {
     "name": "FFmpeg",
     "key": "FFmpeg",
     "command": "uvx",
@@ -1056,18 +1068,6 @@
       "mcp-shell"
     ],
     "homepage": "https://github.com/hdresearch/mcp-shell"
-  },
-  {
-    "name": "Shortform Kit",
-    "key": "ShortformKit",
-    "description": "Free remote MCP server for social video: transcribe public Instagram Reels, TikToks and YouTube videos (also without captions), read their metadata and captions, and look up sourced creator data such as upload specs, loudness targets and monetization programs. No account or API key.",
-    "command": "npx",
-    "args": [
-      "-y",
-      "mcp-remote",
-      "https://shortformkit.com/mcp"
-    ],
-    "homepage": "https://shortformkit.com/mcp-server/"
   },
   {
     "name": "SitePatent",
@@ -1849,7 +1849,7 @@
   {
     "name": "viaSocket",
     "key": "viaSocket",
-    "description": "viaSocket is integration and AI infrastructure for developers: your AI assistant explores viaSocket's docs and APIs, then builds and verifies integrations so your users connect their own apps and your product can act on them, automate workflows and power AI experiences across 2,300+ apps. Hosted server; sign in with OAuth.",
+    "description": "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities. Hosted server; sign in with OAuth.",
     "command": "npx",
     "args": [
       "-y",
@@ -1869,6 +1869,18 @@
       "https://wavegrain.com/api/mcp"
     ],
     "homepage": "https://wavegrain.com/mcp"
+  },
+  {
+    "name": "DocStar",
+    "key": "DocStar",
+    "description": "Turns your product's API into published docs that your users' AI assistants can read and call. Hosted server; reading docs needs no account, changes need sign-in with OAuth.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.docstar.io/mcp"
+    ],
+    "homepage": "https://docstar.io"
   },
   {
     "name": "CheapCarRent Search",
