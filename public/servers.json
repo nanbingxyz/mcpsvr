@@ -2048,5 +2048,17 @@
     "description": "Connects the parts of AI work that need a person (native-speaker review of Korean written or translated by AI, human judgment, on-site checks in Korea) with real people in Korea. Run by Saram Johap, a small Korean company. Read-only remote MCP (Streamable HTTP, no auth): list_services, how_to_request_human_help, list_open_jobs. Tools do not place orders, take payments or store data.",
     "url": "https://sonnaru.com/mcp/public",
     "homepage": "https://sonnaru.com/"
+  },
+  {
+    "name": "ilolink",
+    "key": "ilolink",
+    "description": "Publish documents (Markdown, HTML, PDF, images) to shareable links with read analytics, and read or write a shared team registry of skills, specs, plans and runbooks. Hosted server; sign in with OAuth. Free for one person.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.ilolink.com/mcp"
+    ],
+    "homepage": "https://ilolink.com/mcp"
   }
 ]
