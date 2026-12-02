@@ -629,6 +629,18 @@
     "homepage": "https://fork.zone/from/mcpsvr"
   },
   {
+    "name": "Frank AI Researcher",
+    "key": "FrankAIResearcher",
+    "description": "AI-moderated voice interviews with your own customers: create a research study, edit and publish it, then list and read the interviews. 50+ languages. Hosted server; sign in with OAuth. Free plan with 60 voice minutes a month.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://api.hifrank.ai/mcp"
+    ],
+    "homepage": "https://www.hifrank.ai/?utm_source=mcpsvr&utm_medium=directory&utm_campaign=mcp"
+  },
+  {
     "name": "FFmpeg",
     "key": "FFmpeg",
     "command": "uvx",
@@ -1058,18 +1070,6 @@
     "homepage": "https://github.com/hdresearch/mcp-shell"
   },
   {
-    "name": "Shortform Kit",
-    "key": "ShortformKit",
-    "description": "Free remote MCP server for social video: transcribe public Instagram Reels, TikToks and YouTube videos (also without captions), read their metadata and captions, and look up sourced creator data such as upload specs, loudness targets and monetization programs. No account or API key.",
-    "command": "npx",
-    "args": [
-      "-y",
-      "mcp-remote",
-      "https://shortformkit.com/mcp"
-    ],
-    "homepage": "https://shortformkit.com/mcp-server/"
-  },
-  {
     "name": "SitePatent",
     "key": "SitePatent",
     "description": "Read-only remote MCP server for the SitePatent directory of startups, SaaS, AI and developer tools: search listings, read a full listing profile, find alternatives to a product, browse categories and see what is trending. Streamable HTTP, no API key, no account.",
@@ -1205,6 +1205,16 @@
       "ACCESS_TOKEN_SECRET": "{{accessSecret@string::You can get the ACCESS_TOKEN_SECRET from https://developer.twitter.com/}}"
     },
     "homepage": "https://github.com/EnesCinr/twitter-mcp"
+  },
+  {
+    "name": "VideoGen",
+    "key": "VideoGen",
+    "description": "Create editable AI videos, product ads, images and voiceovers, edit projects, and export MP4s. Hosted Streamable HTTP MCP; requires your own VideoGen API key and account credits for generation.",
+    "url": "https://mcp.videogen.io/mcp",
+    "headers": {
+      "Authorization": "Bearer {{apiKey@string::VideoGen API key from https://app.videogen.io/api, without Bearer prefix}}"
+    },
+    "homepage": "https://videogen.io/videogen-mcp"
   },
   {
     "name": "Warmerly",
@@ -1707,9 +1717,12 @@
     "key": "AdTestAI",
     "description": "Score an image, video or text ad on 13 effectiveness dimensions before you spend on media; returns a section-by-section report with concrete fixes (1 credit per analysis).",
     "command": "npx",
-    "args": ["-y", "adtest-mcp"],
+    "args": [
+      "-y",
+      "adtest-mcp"
+    ],
     "env": {
-        "ADTEST_API_KEY": "{{apiKey@string::Your AdTest.AI developer API key (app.adtest.ai → Developer → Generate key)}}"
+      "ADTEST_API_KEY": "{{apiKey@string::Your AdTest.AI developer API key (app.adtest.ai → Developer → Generate key)}}"
     },
     "homepage": "https://github.com/menaker/adtest-mcp"
   },
@@ -1733,7 +1746,10 @@
     "key": "Varity",
     "description": "Deploy apps, AI agents, and LLMs to production from your AI client, with the monthly cost shown before you deploy. Tools cover deploys, status, logs, app templates, virtual machines, and cost estimates. Deploys need the Varity CLI (pipx install varitykit) and a deploy key.",
     "command": "npx",
-    "args": ["-y", "@varity-labs/mcp"],
+    "args": [
+      "-y",
+      "@varity-labs/mcp"
+    ],
     "homepage": "https://github.com/varity-labs/varity-mcp"
   },
   {
@@ -1849,7 +1865,7 @@
   {
     "name": "viaSocket",
     "key": "viaSocket",
-    "description": "viaSocket is integration and AI infrastructure for developers: your AI assistant explores viaSocket's docs and APIs, then builds and verifies integrations so your users connect their own apps and your product can act on them, automate workflows and power AI experiences across 2,300+ apps. Hosted server; sign in with OAuth.",
+    "description": "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities. Hosted server; sign in with OAuth.",
     "command": "npx",
     "args": [
       "-y",
@@ -1857,6 +1873,193 @@
       "https://connect.viasocket.com/mcp"
     ],
     "homepage": "https://viasocket.com/"
+  },
+  {
+    "name": "Wavegrain",
+    "key": "Wavegrain",
+    "description": "Curated TikTok slideshows and Instagram carousels for your brand on autopilot. Agents read your brand, make slideshows in its voice with your photos, edit slides, schedule them and export, within a credit limit you set. Hosted server; sign in with OAuth.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://wavegrain.com/api/mcp"
+    ],
+    "homepage": "https://wavegrain.com/mcp"
+  },
+  {
+    "name": "DocStar",
+    "key": "DocStar",
+    "description": "Turns your product's API into published docs that your users' AI assistants can read and call. Hosted server; reading docs needs no account, changes need sign-in with OAuth.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.docstar.io/mcp"
+    ],
+    "homepage": "https://docstar.io"
+  },
+  {
+    "name": "CheapCarRent Search",
+    "key": "CheapCarRentSearch",
+    "description": "List CheapCarRent pickup cities and airports, then search live car rental offers from local companies (15,000 pickup points in 46 countries, 19 languages). Hosted remote MCP; Streamable HTTP, no authentication, read-only tools list_locations and search_cars.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://cheapcarent.com/mcp"
+    ],
+    "homepage": "https://cheapcarent.com/developers"
+  },
+  {
+    "name": "chempane",
+    "key": "Chempane",
+    "description": "Chemistry panel for Claude Desktop (formerly chemdraw-mcp): draws molecules from names or SMILES as 2D structures (PNG/SVG) and rotatable 3D models with RDKit, plus reaction schemes, SN1/SN2/Fischer esterification mechanisms and protein cartoons from the PDB or AlphaFold. Unofficial, not affiliated with Revvity.",
+    "command": "uvx",
+    "args": [
+      "chempane"
+    ],
+    "homepage": "https://github.com/chempane/chempane"
+  },
+  {
+    "name": "MSG91",
+    "key": "MSG91",
+    "description": "MSG91 is a cloud communication platform: search the MSG91 docs and call its APIs for SMS, WhatsApp, email, voice calls and OTP verification from your AI assistant. Hosted server; sign in with OAuth.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.msg91.com/mcp"
+    ],
+    "homepage": "https://msg91.com/"
+  },
+  {
+    "name": "MakeAIVideo",
+    "key": "MakeAIVideo",
+    "description": "Create finished short-form AI videos (script, AI voiceover, AI or stock scenes, captions, music) from a prompt or script, get the MP4, and post or schedule it to TikTok, Instagram or YouTube. Needs a MakeAIVideo API key; videos use account credits. Also hosted at https://mcp.makeaivideo.ai with OAuth.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@makeaivideo/mcp"
+    ],
+    "env": {
+      "MAKEAIVIDEO_API_KEY": "{{apiKey@string::Your MakeAIVideo API key}}"
+    },
+    "homepage": "https://github.com/makeaivideo-ai/mcp"
+  },
+  {
+    "name": "Cloud Alter Ego",
+    "key": "CloudAlterEgo",
+    "description": "One memory for every AI chat. Works in Claude, ChatGPT, Gemini and any AI chat with MCP. Logs every question automatically and keeps notes as plain files in your own cloud. Hosted server; sign in with OAuth.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://cloudalterego.cafeboon.com/mcp"
+    ],
+    "homepage": "https://cloudalterego.cafeboon.com"
+  },
+  {
+    "name": "Clema",
+    "key": "Clema",
+    "description": "Clema is an AI analyst for higher-ed institutional research (IR) teams. Work the IR data request queue (list, read, create and update tickets) and query the public IPEDS and College Scorecard datasets with read-only SQL. Hosted server; sign in with OAuth. Needs a paid Clema plan; free trial available.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.clema.ai/mcp"
+    ],
+    "homepage": "https://clema.ai/docs/mcp"
+  },
+  {
+    "name": "Genaya Connect",
+    "key": "GenayaConnect",
+    "description": "Ask about a service business's appointments, clients, invoices, calls and tasks in Genaya through its hosted MCP server. With a Genaya API key (Allow MCP on, under Settings > Developer) it reads and answers questions only; hosts that sign in with OAuth can also prepare changes the member confirms. Hosted remote MCP, Streamable HTTP. Paid product, every plan starts with a 14-day free trial.",
+    "url": "https://api.genaya.com/mcp",
+    "headers": {
+      "Authorization": "Bearer {{apiKey@string::Genaya API key with Allow MCP on (Settings > Developer in Genaya), without Bearer prefix}}"
+    },
+    "homepage": "https://developer.genaya.com/mcp"
+  },
+  {
+    "name": "Weeple Logistics Tools",
+    "key": "WeepleLogistics",
+    "description": "217 free logistics calculators (CFT, CBM, volumetric and chargeable weight, truck and part-load freight, container loading, Indian customs duty, GST), India pincode search and prefilled transport quote links. Hosted remote MCP, read-only, no API key or sign-in.",
+    "url": "https://www.weeple.in/mcp",
+    "homepage": "https://www.weeple.in/tools/mcp-server"
+  },
+  {
+    "name": "SOP Retrieval MCP",
+    "key": "SopRetrievalMcp",
+    "description": "Self-serve SOP retrieval for AI agents: query versioned SOP documents and get cited sections back. Local stdio MCP, MIT, pip install sop-retrieval-mcp.",
+    "command": "python3",
+    "args": [
+      "-m",
+      "sop_retrieval_mcp"
+    ],
+    "homepage": "https://github.com/tanbopiao/sop-retrieval-mcp"
+  },
+  {
+    "name": "Agent Eval Engine",
+    "key": "AgentEvalEngine",
+    "description": "Verifiable agent evaluation engine: deterministic scoring with a hash-chain audit trail, so eval results can be independently checked. Local stdio MCP, Apache-2.0, pip install agent-eval-engine.",
+    "command": "python3",
+    "args": [
+      "-m",
+      "agent_eval_engine"
+    ],
+    "homepage": "https://github.com/tanbopiao/agent-eval-engine"
+  },
+  {
+    "name": "Constraint Runtime",
+    "key": "ConstraintRuntime",
+    "description": "Agent constraint runtime: rule fences, shadow runs, circuit breaking and audit replay to keep autonomous agents inside declared boundaries. Local stdio MCP, Apache-2.0, pip install constraint-runtime.",
+    "command": "python3",
+    "args": [
+      "-m",
+      "constraint_runtime"
+    ],
+    "homepage": "https://github.com/tanbopiao/constraint-runtime"
+  },
+  {
+    "name": "Taixuan Semantic Base",
+    "key": "TaixuanSemanticBase",
+    "description": "Three-state semantic translation base with coupling adjudication, for mapping natural language onto structured agent operations. Local stdio MCP, pip install taixuan-semantic-base.",
+    "command": "python3",
+    "args": [
+      "-m",
+      "taixuan_semantic_base"
+    ],
+    "homepage": "https://github.com/tanbopiao/taixuan-semantic-base"
+  },
+  {
+    "name": "Nine Pivots Governance",
+    "key": "NinePivotsGovernance",
+    "description": "Governance runtime for autonomous agent evolution: admission gate, process monitor, final verdict, checkpointed long tasks and event-stream memory. Pure Python stdlib, local stdio MCP, Apache-2.0.",
+    "command": "python3",
+    "args": [
+      "-m",
+      "mcp_server"
+    ],
+    "homepage": "https://github.com/tanbopiao/jiushu-governance"
+  },
+  {
+    "name": "Sonnaru",
+    "key": "Sonnaru",
+    "description": "Connects the parts of AI work that need a person (native-speaker review of Korean written or translated by AI, human judgment, on-site checks in Korea) with real people in Korea. Run by Saram Johap, a small Korean company. Read-only remote MCP (Streamable HTTP, no auth): list_services, how_to_request_human_help, list_open_jobs. Tools do not place orders, take payments or store data.",
+    "url": "https://sonnaru.com/mcp/public",
+    "homepage": "https://sonnaru.com/"
+  },
+  {
+    "name": "ilolink",
+    "key": "ilolink",
+    "description": "Publish documents (Markdown, HTML, PDF, images) to shareable links with read analytics, and read or write a shared team registry of skills, specs, plans and runbooks. Hosted server; sign in with OAuth. Free for one person.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.ilolink.com/mcp"
+    ],
+    "homepage": "https://ilolink.com/mcp"
   },
   {
     "name": "kosa8",
