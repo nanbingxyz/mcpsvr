@@ -1,6 +1,7 @@
 {
   "name": "Teamwork.com",
   "key": "Teamwork",
+  "category": "productivity",
   "description": "Teamwork.com official MCP server.",
   "command": "docker",
   "args": [

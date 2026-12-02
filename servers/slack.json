@@ -1,5 +1,6 @@
 {
   "key": "Slack",
+  "category": "communication",
   "command": "npx",
   "description": "MCP Server for the Slack API, enabling Claude to interact with Slack workspaces.",
   "args": [

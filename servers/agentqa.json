@@ -1,6 +1,7 @@
 {
   "name": "agent-qa",
   "key": "agentqa",
+  "category": "developer-tools",
   "description": "Natural-language web and mobile testing from vostride, with advanced memidex memory and self-improvement. Requires Node.js 24+ and an initialized project with model credentials and browser or mobile dependencies.",
   "command": "npx",
   "args": [

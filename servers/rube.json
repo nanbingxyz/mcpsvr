@@ -1,6 +1,7 @@
 {
   "name": "Rube",
   "key": "Rube",
+  "category": "productivity",
   "description": "Rube is a MCP server that connects your AI tools to 500+ apps like Gmail, Slack, GitHub, and Notion",
   "command": "npx",
   "args": [

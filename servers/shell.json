@@ -1,5 +1,6 @@
 {
   "key": "Shell",
+  "category": "browser-and-desktop",
   "command": "npx",
   "description": "A Node.js MCP implementation enables secure shell command execution for AI models.",
   "args": [

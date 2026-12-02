@@ -1,5 +1,6 @@
 {
   "key": "Git",
+  "category": "developer-tools",
   "command": "uvx",
   "description": "Tools to read, search, and manipulate Git repositories",
   "args": [

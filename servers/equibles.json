@@ -1,6 +1,7 @@
 {
   "name": "Equibles",
   "key": "Equibles",
+  "category": "finance",
   "description": "US stock market data: SEC filing search with exact source lines, XBRL financial statements, earnings call transcripts, insider and congressional trades, 13F holdings, short interest, prices and macro data. 130 tools; 10 of them write to your own Equibles portfolios, watchlist or feedback. Needs a free Equibles API key (100 requests a day).",
   "command": "npx",
   "args": [

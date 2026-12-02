@@ -1,6 +1,7 @@
 {
   "name": "Feishu Bot",
   "key": "FeishuBot",
+  "category": "communication",
   "command": "npx",
   "description": "A Feishu bot tool based on MCP protocol, which can easily send messages to Feishu group chats.",
   "args": [

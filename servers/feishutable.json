@@ -1,6 +1,7 @@
 {
   "name": "Feishu Table",
   "key": "FeishuTable",
+  "category": "productivity",
   "command": "npx",
   "description": "A Feishu multi-dimensional table tool based on MCP protocol, which can easily operate Feishu multi-dimensional tables.",
   "args": [

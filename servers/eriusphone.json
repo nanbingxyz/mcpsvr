@@ -1,6 +1,7 @@
 {
   "name": "ERIUS PHONE",
   "key": "EriusPhone",
+  "category": "browser-and-desktop",
   "description": "Drive a hosted ERIUS PHONE Android phone or tablet: read the screen as an accessibility tree or screenshot, tap, type, swipe, launch apps, install APKs, and pull crash logs.",
   "command": "uvx",
   "args": [

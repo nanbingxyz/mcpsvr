@@ -1,6 +1,7 @@
 {
   "name": "CareJobs.Now Healthcare Jobs",
   "key": "CareJobsNow",
+  "category": "jobs-and-recruiting",
   "description": "Search 170,000+ US healthcare job openings and posted pay, read daily from 270 employers. Free, read-only, no API key.",
   "command": "npx",
   "args": [

@@ -1,6 +1,7 @@
 {
   "name": "LurkAPI",
   "key": "LurkAPI",
+  "category": "marketing-and-sales",
   "description": "Public social media data: posts, profiles, comments, video transcripts and ad library results from TikTok, Instagram, YouTube, Reddit, X, LinkedIn and 10 more platforms. Hosted remote server; most calls cost 1 credit, 100 free credits at signup.",
   "command": "npx",
   "args": [

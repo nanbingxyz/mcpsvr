@@ -1,6 +1,7 @@
 {
   "name": "Xquik",
   "key": "Xquik",
+  "category": "marketing-and-sales",
   "command": "npx",
   "description": "Remote MCP server for X data workflows with REST API coverage, extraction tools, webhooks, and account actions.",
   "args": [

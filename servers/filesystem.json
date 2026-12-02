@@ -1,6 +1,7 @@
 {
   "name": "File System",
   "key": "FileSystem",
+  "category": "browser-and-desktop",
   "command": "npx",
   "description": "The server will only allow operations within directories specified via args.",
   "args": [

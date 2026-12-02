@@ -1,6 +1,7 @@
 {
   "name": "Hacker News",
   "key": "HackerNews",
+  "category": "web-search",
   "command": "uvx",
   "description": "The server provides tools for fetching information from Hacker News",
   "args": [

@@ -1,5 +1,6 @@
 {
   "key": "Sqlite",
+  "category": "data-and-analytics",
   "command": "uvx",
   "description": "An MCP server using SQLite allows SQL querying, business data analysis, and automatic memo generation.",
   "args": [

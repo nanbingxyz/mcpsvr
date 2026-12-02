@@ -1,6 +1,7 @@
 {
   "name": "JobYap",
   "key": "JobYap",
+  "category": "jobs-and-recruiting",
   "description": "Search job postings aggregated from companies' official careers sites — salaries, locations, and a community discussion thread on every job.",
   "command": "npx",
   "args": [

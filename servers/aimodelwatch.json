@@ -1,6 +1,7 @@
 {
   "name": "AI Model Watch",
   "key": "AIModelWatch",
+  "category": "ai-and-agents",
   "description": "List the models each AI provider's API serves (OpenRouter, OpenAI, Anthropic, Gemini, Mistral, xAI, DeepSeek) and see which are new since the last check. OpenRouter works without a key.",
   "command": "npx",
   "args": [

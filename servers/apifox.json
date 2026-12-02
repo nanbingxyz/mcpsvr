@@ -1,6 +1,7 @@
 {
   "name": "Apifox",
   "key": "Apifox",
+  "category": "developer-tools",
   "command": "npx",
   "description": "Apifox MCP Server allows developers to generate/modify code and search docs through AI assistants.",
   "args": [

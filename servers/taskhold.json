@@ -1,6 +1,7 @@
 {
   "name": "Taskhold",
   "key": "Taskhold",
+  "category": "productivity",
   "description": "A task list you share with your coding agents: next task, steps, live progress and blocked questions you answer from a web board. Hosted remote MCP. Paid, $12/month with a 7-day trial; needs a Taskhold API key.",
   "url": "https://taskhold.com/api/mcp",
   "headers": {

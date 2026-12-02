@@ -1,6 +1,7 @@
 {
   "name": "EvoLink",
   "key": "EvoLink",
+  "category": "media-and-design",
   "description": "Generate images, video, music, and speech through EvoLink. Browser OAuth sign-in via mcp-remote, with no API key setup. Model discovery and cost estimates are free; generation uses your EvoLink balance. Review costs and approve each paid task.",
   "command": "npx",
   "args": [

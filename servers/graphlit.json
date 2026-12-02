@@ -1,6 +1,7 @@
 {
   "name": "Graphlit",
   "key": "Graphlit",
+  "category": "knowledge-and-documents",
   "command": "npx",
   "description": "Ingest anything from Slack, Discord, websites, Google Drive, email, Jira, Linear or GitHub into a Graphlit project - and then search and retrieve relevant knowledge within an MCP client",
   "args": [

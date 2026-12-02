@@ -1,6 +1,7 @@
 {
   "name": "Remoet",
   "key": "Remoet",
+  "category": "jobs-and-recruiting",
   "description": "Search public tech jobs from company careers pages and discover companies by their tech stack through the hosted MCP server. Free for job seekers.",
   "command": "npx",
   "args": [

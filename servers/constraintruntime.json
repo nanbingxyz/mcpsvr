@@ -1,6 +1,7 @@
 {
   "name": "Constraint Runtime",
   "key": "ConstraintRuntime",
+  "category": "ai-and-agents",
   "description": "Agent constraint runtime: rule fences, shadow runs, circuit breaking and audit replay to keep autonomous agents inside declared boundaries. Local stdio MCP, Apache-2.0, pip install constraint-runtime.",
   "command": "python3",
   "args": [

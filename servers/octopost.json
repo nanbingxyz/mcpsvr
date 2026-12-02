@@ -1,6 +1,7 @@
 {
   "name": "Octopost",
   "key": "Octopost",
+  "category": "marketing-and-sales",
   "description": "Posts to X, Bluesky, Mastodon, LinkedIn and Threads for your agent: threads, scheduling, an interval queue and an approval queue for posts a person should check first. Hosted remote MCP, OAuth sign-in. Paid, from $29/month with a 7-day $1 trial.",
   "command": "npx",
   "args": [

@@ -1,5 +1,6 @@
 {
   "key": "Twitter",
+  "category": "marketing-and-sales",
   "command": "npx",
   "description": "This MCP server allows Clients to interact with Twitter, enabling posting tweets and searching Twitter.",
   "args": [

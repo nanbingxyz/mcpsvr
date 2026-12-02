@@ -1,6 +1,7 @@
 {
   "name": "Genaya Connect",
   "key": "GenayaConnect",
+  "category": "productivity",
   "description": "Ask about a service business's appointments, clients, invoices, calls and tasks in Genaya through its hosted MCP server. With a Genaya API key (Allow MCP on, under Settings > Developer) it reads and answers questions only; hosts that sign in with OAuth can also prepare changes the member confirms. Hosted remote MCP, Streamable HTTP. Paid product, every plan starts with a 14-day free trial.",
   "url": "https://api.genaya.com/mcp",
   "headers": {

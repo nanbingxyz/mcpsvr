@@ -1,6 +1,7 @@
 {
   "name": "OptionsAhoy",
   "key": "OptionsAhoy",
+  "category": "finance",
   "description": "Equity-compensation tax/trade optimizer: ISO/AMT exercise scheduling, NSO, RSU sell-vs-hold, QSBS qualification, single-stock concentration, protective-put/collar hedging, and multi-year equity-funding plans. Full federal tax code plus all 50 states and DC.",
   "command": "npx",
   "args": [

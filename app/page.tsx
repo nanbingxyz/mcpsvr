@@ -3,6 +3,7 @@ import Footer from "@/components/footer";
 import HeroText from "@/components/hero-text";
 import { RetroGrid } from "@/components/ui/retro-grid";
 import SearchInput from "@/components/search-input";
+import categoryLabels from "@/lib/server-categories.json";
 import allServers from "@/public/servers.json";
 import { useState, useMemo, useCallback } from "react";
 import ServerDialog from "@/components/server-dialog";
@@ -23,43 +24,62 @@ const cmdBgColor = (cmd: string) => {
   }
 };
 
+const catalog = allServers
+  .map(({ category, ...config }) => ({ category, config }))
+  .sort(({ config: a }, { config: b }) =>
+    (a.name || a.key).localeCompare(b.name || b.key),
+  );
+const catalogCategories = new Set(catalog.map(({ category }) => category));
+const availableCategories = Object.entries(categoryLabels).filter(([category]) =>
+  catalogCategories.has(category),
+);
+const categoryButtonClass =
+  "min-h-9 rounded-full border border-stone-200 bg-white px-2.5 py-1.5 text-[13px] font-medium text-stone-700 transition-colors hover:border-stone-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-700 aria-pressed:border-stone-800 aria-pressed:bg-stone-800 aria-pressed:text-white sm:px-3.5 sm:text-sm";
+
 export default function Home() {
-  const [filter, setFilter] = useState<string[]>([]);
+  const [keywords, setKeywords] = useState<string[]>([]);
+  const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
   const [open, setOpen] = useState(false);
-  const [server, setServer] = useState(null);
+  const [server, setServer] = useState<(typeof catalog)[number]["config"] | null>(
+    null,
+  );
   const onSearch = useCallback((words: string[]) => {
-    setFilter(words);
+    setKeywords(words.map((word) => word.toLowerCase()));
   }, []);
 
-  const highlightText = (text: string) => {
-    let result = text;
-    filter.forEach((word) => {
-      const regex = new RegExp(word, "gi");
-      result = result.replace(
-        regex,
-        (match) => `<span class="highlight">${match}</span>`,
-      );
-    });
-    return result;
+  const toggleCategory = (category: string) => {
+    setSelectedCategories((current) =>
+      current.includes(category)
+        ? current.filter((value) => value !== category)
+        : [...current, category],
+    );
   };
-  const servers = useMemo(() => {
-    let filteredServers = allServers;
-    if (filter.length > 0) {
-      filteredServers = allServers.filter((s: any) => {
-        return filter.every((f) => {
-          return (
-            (s.name || s.key).toLowerCase().includes(f.toLowerCase()) ||
-            (s.description || "").toLowerCase().includes(f.toLowerCase())
-          );
-        });
-      });
+
+  const searchPattern = useMemo(() => {
+    if (keywords.length === 0) return null;
+    const escaped = keywords.map((word) => word.replace(/[.*+?^${}|[\]\\]/g, "\\$&"));
+    return new RegExp("(" + escaped.join("|") + ")", "gi");
+  }, [keywords]);
+
+  const highlightText = (text: string) =>
+    searchPattern
+      ? text.split(searchPattern).map((part, index) =>
+          index % 2 === 0 ? part : (
+            <mark className="highlight" key={index}>
+              {part}
+            </mark>
+          ),
+        )
+      : text;
+
+  const servers = catalog.filter(({ category, config }) => {
+    if (selectedCategories.length > 0 && !selectedCategories.includes(category)) {
+      return false;
     }
-    return filteredServers.sort((a, b) => {
-      const nameA = a.name || a.key;
-      const nameB = b.name || b.key;
-      return nameA.localeCompare(nameB);
-    });
-  }, [filter]);
+    const name = (config.name || config.key).toLowerCase();
+    const description = (config.description || "").toLowerCase();
+    return keywords.every((word) => name.includes(word) || description.includes(word));
+  });
 
   return (
     <div className="mx-auto w-full h-full flex flex-col">
@@ -69,12 +89,12 @@ export default function Home() {
             <div className="mr-3 flex-shrink-0">
               <img src="/logo.png" width="48" alt="mcpsvr logo" />
             </div>
-            <div className="flex gap-2">
+            <div className="flex min-w-0 gap-2">
               <SearchInput onSearch={onSearch} />
               <a
                 href="https://github.com/nanbingxyz/mcpsvr"
                 target="_blank"
-                className="bg-stone-800 px-2 sm:px-4 py-2 rounded-md text-gray-50 flex justify-start gap-1"
+                className="bg-stone-800 px-2 sm:px-4 py-2 rounded-md text-gray-50 flex shrink-0 justify-start gap-1"
               >
                 <svg
                   width="24px"
@@ -112,25 +132,54 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="header text-2xl font-bold pt-4 h-64 mx-auto relative">
-          <div className="hidden md:block">
-            <div className="absolute flex justify-center w-full">
-              <div className="max-auto top-0">
-                <HeroText />
-              </div>
+        <div className="header">
+          <div className="relative hidden overflow-hidden md:block">
+            <RetroGrid className="inset-0" />
+            <div className="relative">
+              <HeroText />
             </div>
-            <RetroGrid />
           </div>
-          <div className="block md:hidden">
-            <p className="text-4xl font-bold px-4 pt-12">
-              Discover Exceptional MCP Servers
-            </p>
-          </div>
+          <p className="px-4 py-8 text-center text-3xl font-bold sm:text-4xl md:hidden">
+            Discover Exceptional MCP Servers
+          </p>
+        </div>
+        <div
+          role="group"
+          aria-label="Filter by category"
+          className="mx-auto mb-2 flex max-w-5xl flex-wrap justify-center gap-1.5 px-4 sm:gap-2"
+        >
+          <button
+            type="button"
+            aria-pressed={selectedCategories.length === 0}
+            className={categoryButtonClass}
+            onClick={() => setSelectedCategories([])}
+          >
+            All categories
+          </button>
+          {availableCategories.map(([category, label]) => (
+            <button
+              key={category}
+              type="button"
+              aria-pressed={selectedCategories.includes(category)}
+              className={categoryButtonClass}
+              onClick={() => toggleCategory(category)}
+            >
+              {label}
+            </button>
+          ))}
         </div>
       </header>
-      <main className="w-full px-4 flex-grow sm:mt-0 -mt-4">
+      <main className="w-full flex-grow px-4">
+        <p
+          role="status"
+          className={servers.length > 0 ? "sr-only" : "py-12 text-center text-stone-600"}
+        >
+          {servers.length > 0
+            ? (servers.length === 1 ? "1 server found" : servers.length + " servers found")
+            : "No servers match your search and category filters."}
+        </p>
         <div className="servers grid justify-items-start gap-4">
-          {servers.map((s) => (
+          {servers.map(({ config: s }) => (
             <div
               key={s.key}
               className="hover:bg-stone-100 p-4 rounded-lg sm:max-w-72 w-full bg-stone-50 text-left flex flex-col group"
@@ -138,16 +187,12 @@ export default function Home() {
               <div
                 className="cursor-pointer"
                 onClick={() => {
-                  setServer(s as any);
+                  setServer(s);
                   setOpen(true);
                 }}
               >
                 <div className="text-xl font-medium mb-2">
-                  <span
-                    dangerouslySetInnerHTML={{
-                      __html: highlightText(s.name || s.key),
-                    }}
-                  />
+                  {highlightText(s.name || s.key)}
                 </div>
                 <div className="flex flex-start gap-2 items-center mb-2">
                   {s.command && (
@@ -180,10 +225,9 @@ export default function Home() {
                     WebkitBoxOrient: "vertical",
                     lineHeight: "1.2",
                   }}
-                  dangerouslySetInnerHTML={{
-                    __html: highlightText(s.description || ""),
-                  }}
-                />
+                >
+                  {highlightText(s.description || "")}
+                </div>
               </div>
               <div className="flex justify-end mt-4">
                 <a

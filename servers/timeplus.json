@@ -1,5 +1,6 @@
 {
   "key": "Timeplus",
+  "category": "data-and-analytics",
   "command": "uvx",
   "description": "MCP Server for Timeplus, a SQL database to process millions of rows per second from Kafka, Pulsar, or ClickHouse.",
   "args": [

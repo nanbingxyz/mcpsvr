@@ -1,6 +1,7 @@
 {
   "name": "AdTest.AI",
   "key": "AdTestAI",
+  "category": "marketing-and-sales",
   "description": "Score an image, video or text ad on 13 effectiveness dimensions before you spend on media; returns a section-by-section report with concrete fixes (1 credit per analysis).",
   "command": "npx",
   "args": [

@@ -1,6 +1,7 @@
 {
   "name": "Clera",
   "key": "Clera",
+  "category": "jobs-and-recruiting",
   "description": "Search 210,000+ vetted startup candidates, review Clera's picks for your open roles and request intros. OAuth sign-in on first use, no API key.",
   "command": "npx",
   "args": [

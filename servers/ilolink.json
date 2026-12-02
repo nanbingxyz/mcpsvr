@@ -1,6 +1,7 @@
 {
   "name": "ilolink",
   "key": "ilolink",
+  "category": "knowledge-and-documents",
   "description": "Publish documents (Markdown, HTML, PDF, images) to shareable links with read analytics, and read or write a shared team registry of skills, specs, plans and runbooks. Hosted server; sign in with OAuth. Free for one person.",
   "command": "npx",
   "args": [

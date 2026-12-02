@@ -1,5 +1,6 @@
 {
   "key": "Postgres",
+  "category": "data-and-analytics",
   "command": "npx",
   "description": "Read-only database access with schema inspection.",
   "args": [

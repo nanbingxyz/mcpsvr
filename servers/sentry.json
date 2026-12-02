@@ -1,5 +1,6 @@
 {
   "key": "Sentry",
+  "category": "cloud-and-devops",
   "command": "uvx",
   "description": "This server provides tools to inspect error reports, stacktraces, and other debugging information from your Sentry account.",
   "args": [

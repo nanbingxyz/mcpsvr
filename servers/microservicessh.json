@@ -1,6 +1,7 @@
 {
   "name": "microservices.sh",
   "key": "MicroservicesSh",
+  "category": "cloud-and-devops",
   "description": "Inspect verified Cloudflare-native modules and templates, generate app plans, run checks, and trigger confirmation-gated preview deploys.",
   "command": "npx",
   "args": [

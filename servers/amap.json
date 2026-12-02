@@ -1,6 +1,7 @@
 {
   "name": "AMap (GaoDe Map)",
   "key": "AMap",
+  "category": "maps-and-travel",
   "command": "npx",
   "description": "MCP Server for AMap (GaoDe Map)",
   "args": [

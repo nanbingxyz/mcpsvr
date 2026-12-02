@@ -1,6 +1,7 @@
 {
   "name": "BankBridge",
   "key": "BankBridge",
+  "category": "finance",
   "description": "Read-only access to your own US bank, credit card and investment accounts: balances, transactions, spending, recurring charges, holdings. Hosted remote MCP, works with local models. Paid, $5/mo per connected bank; needs a BankBridge API key.",
   "url": "https://bankbridge.money/api/mcp",
   "headers": {

@@ -1,6 +1,7 @@
 {
   "name": "Zip-Codes.com",
   "key": "ZipCodes",
+  "category": "maps-and-travel",
   "description": "Location intelligence for US addresses and ZIP Codes: standardize a US street address to its ZIP+4, look up US ZIP Codes and Canadian postal codes, search by radius, measure distance and validate, and more.",
   "command": "npx",
   "args": [

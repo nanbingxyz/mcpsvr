@@ -1,6 +1,7 @@
 {
   "name": "Sequential Thinking",
   "key": "SequentialThinking",
+  "category": "ai-and-agents",
   "command": "npx",
   "description": "An MCP server tool for dynamic problem-solving with structured thinking.",
   "args": [

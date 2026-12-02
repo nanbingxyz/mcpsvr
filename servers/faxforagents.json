@@ -1,6 +1,7 @@
 {
   "name": "Fax for Agents",
   "key": "FaxForAgents",
+  "category": "communication",
   "description": "Send and receive faxes from an AI agent through the Fax for Agents API. 15 tools for sending, quotes, human review, delegated policies, inbound faxes and delivery evidence, plus guide resources and prompts. A test key reaches a free sandbox, a live key spends prepaid credit.",
   "command": "npx",
   "args": [

@@ -1,6 +1,7 @@
 {
   "name": "Nine Pivots Governance",
   "key": "NinePivotsGovernance",
+  "category": "ai-and-agents",
   "description": "Governance runtime for autonomous agent evolution: admission gate, process monitor, final verdict, checkpointed long tasks and event-stream memory. Pure Python stdlib, local stdio MCP, Apache-2.0.",
   "command": "python3",
   "args": [

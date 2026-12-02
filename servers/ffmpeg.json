@@ -1,6 +1,7 @@
 {
   "name": "FFmpeg",
   "key": "FFmpeg",
+  "category": "media-and-design",
   "command": "uvx",
   "description": "Using ffmpeg command line to achieve an mcp server, can be very convenient, through the dialogue to achieve the local video search, tailoring, stitching, playback and other functions",
   "args": [

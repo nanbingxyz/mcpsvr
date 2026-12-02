@@ -1,6 +1,7 @@
 {
   "name": "Great Work Labs",
   "key": "Great Work Labs",
+  "category": "ai-and-agents",
   "description": "35 small task models behind one tool: moderation, prompt-injection detection, embeddings, reranking, speech to text, OCR, object detection, JSON extraction and more. Hosted remote MCP, OAuth sign-in, connecting asks for nothing. Paid, prepaid per call from $0.005 per 1,000 calls.",
   "command": "npx",
   "args": [

@@ -1,6 +1,7 @@
 {
   "name": "HOL Guard",
   "key": "holGuard",
+  "category": "security-and-identity",
   "description": "Connect a locally installed HOL Guard CLI over stdio. Requires hol-guard on PATH; follow the linked setup instructions. This entry does not install the CLI or enable enforcement.",
   "command": "hol-guard",
   "args": [

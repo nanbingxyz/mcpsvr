@@ -1,6 +1,7 @@
 {
   "name": "MSG91",
   "key": "MSG91",
+  "category": "communication",
   "description": "MSG91 is a cloud communication platform: search the MSG91 docs and call its APIs for SMS, WhatsApp, email, voice calls and OTP verification from your AI assistant. Hosted server; sign in with OAuth.",
   "command": "npx",
   "args": [

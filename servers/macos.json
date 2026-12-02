@@ -1,5 +1,6 @@
 {
   "key": "MacOs",
+  "category": "browser-and-desktop",
   "command": "npx",
   "description": "A Model Context Protocol server that provides macOS-specific system information and operations.",
   "args": [

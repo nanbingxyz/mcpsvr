@@ -1,6 +1,7 @@
 {
   "name": "Aeon",
   "key": "Aeon",
+  "category": "ai-and-agents",
   "description": "Run and manage your Aeon autonomous agent from chat: skills, runs, memory, strategy, packs and settings. Hosted server; sign in with GitHub (OAuth) and pick which agent the client may use.",
   "command": "npx",
   "args": [

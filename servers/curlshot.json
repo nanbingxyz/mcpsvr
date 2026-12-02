@@ -1,6 +1,7 @@
 {
   "name": "CurlShot",
   "key": "CurlShot",
+  "category": "browser-and-desktop",
   "description": "Screenshot API as a remote MCP server: take_screenshot returns a PNG, JPEG, WebP or PDF of any public web page (full page, device presets, cookie banners hidden); list_devices lists device presets. Needs a CurlShot access key (free plan, 100 screenshots a month).",
   "command": "npx",
   "args": [

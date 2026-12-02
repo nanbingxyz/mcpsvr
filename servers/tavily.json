@@ -1,5 +1,6 @@
 {
   "key": "Tavily",
+  "category": "web-search",
   "command": "npx",
   "description": "Seamless interaction with the tavily-search and tavily-extract tools",
   "args": [

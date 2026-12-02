@@ -1,6 +1,7 @@
 {
   "name": "Blender",
   "key": "Blender",
+  "category": "media-and-design",
   "description": "a blender mcp server enables prompt assisted 3D modeling, scene creation, and manipulation",
   "command": "uvx",
   "args": [

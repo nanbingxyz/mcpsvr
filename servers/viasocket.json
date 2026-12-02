@@ -1,6 +1,7 @@
 {
   "name": "viaSocket",
   "key": "viaSocket",
+  "category": "productivity",
   "description": "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities. Hosted server; sign in with OAuth.",
   "command": "npx",
   "args": [

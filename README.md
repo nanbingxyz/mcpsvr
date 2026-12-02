@@ -28,6 +28,7 @@ https://github.com/user-attachments/assets/3d1ec8db-2041-4f2d-b72c-eb8ae17ab31c
 - [Run Locally](#run-locally)
 - [How to Add a Server](#how-to-add-a-server)
 - [Server Schema](#server-schema)
+- [Server Categories](#server-categories)
 - [Parameter Placeholders](#parameter-placeholders)
 - [Contribution Notes](#contribution-notes)
 
@@ -37,7 +38,7 @@ MCP servers are growing fast, but good discovery is still fragmented. MCPSvr giv
 
 ## What You Can Do
 
-- Discover MCP servers from a single browsable directory
+- Discover MCP servers by keyword, category, or both
 - Review runtime commands, arguments, environment variables, and homepage links
 - Contribute new servers or improve existing metadata via pull requests
 - Reuse the registry in MCP clients that support direct installation
@@ -95,6 +96,7 @@ The generator sorts the published array alphabetically by `key`, ignoring case. 
 {
   "name": "Server Identifier",
   "key": "MyServer",
+  "category": "developer-tools",
   "description": "Concise implementation overview",
   "command": "Execution environment specifier (for example uvx, npx, python, node)",
   "args": [
@@ -109,9 +111,42 @@ The generator sorts the published array alphabetically by `key`, ignoring case. 
 
 ### Field Guidelines
 - `key` is case-insensitively unique and starts with an ASCII letter. Use letters and digits for new entries.
+- `category` is required. Use exactly one lowercase English value from the table below, as a JSON string.
 - `name` is optional and falls back to `key` when omitted
 - `env` and `homepage` are optional but strongly recommended
 - Keep descriptions short and practical so clients can display them cleanly
+
+## Server Categories
+
+Choose the category for the main task a user would install the server to do. For a server with several capabilities, use the one emphasized in its documentation. A PostgreSQL connector belongs in Data & Analytics, a Notion workspace connector in Knowledge & Documents, and a flight finder in Maps & Travel. For a new use case that falls outside the table, propose a category in your pull request.
+
+On the homepage, selecting several categories shows servers from any selected category. Keyword search further narrows those results. The homepage shows categories once they have entries.
+
+| Value | Homepage label | Use for |
+| --- | --- | --- |
+| `ai-and-agents` | AI & Agents | AI model access, agent frameworks, agent memory, evaluation, and MCP discovery |
+| `blockchain` | Blockchain | On-chain data, wallets, smart contracts, and DeFi |
+| `browser-and-desktop` | Browser & Desktop | Browser and device automation, screenshots, local files, and shell access |
+| `cloud-and-devops` | Cloud & DevOps | Hosting, deployment, infrastructure management, and production monitoring |
+| `commerce-and-logistics` | Commerce & Logistics | Shopping, orders, shipping, fulfillment, and delivery |
+| `communication` | Communication | Email, messaging, calls, meetings, and transcripts of team meetings |
+| `data-and-analytics` | Data & Analytics | Databases, SQL, data pipelines, and general-purpose analytics |
+| `developer-tools` | Developer Tools | Code, version control, API documentation, and software testing |
+| `education` | Education | Learning platforms, courses, tutoring, and assessments |
+| `finance` | Finance | Banking, market data, investing, mortgages, and tax calculations |
+| `jobs-and-recruiting` | Jobs & Recruiting | Job listings, applications, candidate search, and hiring |
+| `knowledge-and-documents` | Knowledge & Documents | Notes, wikis, document sharing, and knowledge retrieval |
+| `legal-and-compliance` | Legal & Compliance | Legal research, contract review, and regulatory compliance |
+| `maps-and-travel` | Maps & Travel | Geocoding, directions, flights, hotels, and car rentals |
+| `marketing-and-sales` | Marketing & Sales | Advertising, SEO, customer research, CRM, outreach, and social publishing |
+| `media-and-design` | Media & Design | Creating or editing images, audio, video, captions, and 3D assets |
+| `productivity` | Productivity | Tasks, projects, calendars, office suites, and cross-app workflows |
+| `science-and-health` | Science & Health | Scientific literature, research tools, and health information |
+| `security-and-identity` | Security & Identity | Threat intelligence, access control, credentials, and security auditing |
+| `smart-home-and-iot` | Smart Home & IoT | Connected devices, home automation, and sensors |
+| `sports-and-entertainment` | Sports & Entertainment | Sports scores, fixtures, and discovery of games, shows, or events |
+| `utilities` | Utilities | General-purpose helpers such as time zone and file format conversion |
+| `web-search` | Web Search | Public web search, crawling, and content extraction |
 
 ## Parameter Placeholders
 
@@ -127,6 +162,7 @@ Example:
 {
   "name": "File System Access Control",
   "key": "FileSystem",
+  "category": "browser-and-desktop",
   "command": "npx",
   "description": "Enforces directory-level operation restrictions through specified arguments",
   "args": [

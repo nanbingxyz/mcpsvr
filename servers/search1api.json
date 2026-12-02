@@ -1,5 +1,6 @@
 {
   "key": "Search1api",
+  "category": "web-search",
   "command": "npx",
   "description": "A Model Context Protocol (MCP) server that provides search and crawl functionality using Search1API.",
   "args": [

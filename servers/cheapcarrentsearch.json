@@ -1,6 +1,7 @@
 {
   "name": "CheapCarRent Search",
   "key": "CheapCarRentSearch",
+  "category": "maps-and-travel",
   "description": "List CheapCarRent pickup cities and airports, then search live car rental offers from local companies (15,000 pickup points in 46 countries, 19 languages). Hosted remote MCP; Streamable HTTP, no authentication, read-only tools list_locations and search_cars.",
   "command": "npx",
   "args": [

@@ -1,6 +1,7 @@
 {
   "name": "LLM.txt",
   "key": "LLMTxt",
+  "category": "developer-tools",
   "command": "npx",
   "description": "A MCP server that extracts and serves context from llm.txt files, enabling AI models to understand file structure, dependencies, and code relationships in development environments.",
   "args": [

@@ -1,6 +1,7 @@
 {
   "name": "Google Analytics 4 MCP Sever",
   "key": "GA4MCP",
+  "category": "marketing-and-sales",
   "command": "python",
   "description": "MCP Server of Google Analytics to access the data via Claude, Cursor and more.",
   "args": [

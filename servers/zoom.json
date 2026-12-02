@@ -1,6 +1,7 @@
 {
   "name": "Zoom",
   "key": "Zoom",
+  "category": "communication",
   "description": "Now you can date a Zoom meeting with AI's help",
   "command": "npx",
   "args": [

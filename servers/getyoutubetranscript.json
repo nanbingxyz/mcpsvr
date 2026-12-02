@@ -1,6 +1,7 @@
 {
   "name": "GetYouTubeTranscript",
   "key": "GetYouTubeTranscript",
+  "category": "media-and-design",
   "description": "Get YouTube transcripts with timestamps, search YouTube, and browse channels and playlists. Hosted remote MCP; needs a GetYouTubeTranscript API key.",
   "url": "https://getyoutubetranscript.com/api/mcp",
   "headers": {

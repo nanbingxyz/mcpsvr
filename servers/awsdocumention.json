@@ -1,6 +1,7 @@
 {
   "name": "AWSDocumention",
   "key": "AWSDocumention",
+  "category": "developer-tools",
   "description": "This MCP server provides tools to access AWS documentation, search for content, and get recommendations. Python 3.10 or newer",
   "command": "uvx",
   "args": [

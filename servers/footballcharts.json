@@ -1,6 +1,7 @@
 {
   "name": "Football Charts",
   "key": "FootballCharts",
+  "category": "sports-and-entertainment",
   "description": "Free football statistics, league tables, match results, half-time scores, goal-timing distributions (45+ and 90+ stoppage time) and upcoming fixtures across 98 leagues in 44 countries. Keyless out of the box.",
   "command": "npx",
   "args": [

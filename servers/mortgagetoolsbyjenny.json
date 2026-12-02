@@ -1,6 +1,7 @@
 {
   "name": "Mortgage Tools by Jenny",
   "key": "MortgageToolsByJenny",
+  "category": "finance",
   "description": "Read-only Canadian mortgage calculators in CAD as a remote MCP server: compare renewal offers, extra payments and lump sums, breaking a mortgage early, and debt consolidation. No sign-in or API key.",
   "command": "npx",
   "args": [

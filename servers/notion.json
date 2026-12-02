@@ -1,6 +1,7 @@
 {
   "name": "Notion",
   "key": "Notion",
+  "category": "knowledge-and-documents",
   "command": "npx",
   "description": "Notion's official MCP server that provides access to Notion databases.",
   "args": [

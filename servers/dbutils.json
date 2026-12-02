@@ -1,6 +1,7 @@
 {
   "name": "Database Utilities",
   "key": "DbUtils",
+  "category": "data-and-analytics",
   "command": "uvx",
   "description": "A unified database access service supporting PostgreSQL and SQLite. With an abstraction layer design, it provides a simple, unified database operation interface for MCP servers.",
   "args": [

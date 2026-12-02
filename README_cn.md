@@ -8,6 +8,8 @@ MCPSvr 是从 [5ire](http://github.com/nanbingxyz/5ire) 衍生出的一个项目
 
 **这里的Servers支持像 5ire 这样的 MCP 客户端直接安装和运行。**
 
+首页支持按分类和关键词查找。选择多个分类时，会显示属于任一所选分类的 Server，关键词会进一步缩小结果范围。分类有条目后才会显示在首页。
+
 ![](https://private-user-images.githubusercontent.com/11755645/416956309-c034bef6-5ecd-4cc1-b0ea-e5226ae1a4b4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDA1NDA0MzYsIm5iZiI6MTc0MDU0MDEzNiwicGF0aCI6Ii8xMTc1NTY0NS80MTY5NTYzMDktYzAzNGJlZjYtNWVjZC00Y2MxLWIwZWEtZTUyMjZhZTFhNGI0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAyMjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMjI2VDAzMjIxNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTNmYzI3NjA0MmRlMzhjYWM2MWQwMGE2ZGFlNDczMDczNTY4NWY4MGVkMmMxNzY1YjMxOTgzZmI2Y2RjNGRjMmMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.MOkPRVxzPaxfXX1DZI5MWsOMKNKgqSZ35G62CQolb3c)
 
 ## 如何提交
@@ -27,6 +29,7 @@ MCPSvr 是从 [5ire](http://github.com/nanbingxyz/5ire) 衍生出的一个项目
 {
   "name": "Server Identifier",
   "key": "MyServer",
+  "category": "developer-tools",
   "description": "Concise implementation overview",
   "command": "Execution environment specifier (e.g., uvx, npx, python, node)",
   "args": [
@@ -44,6 +47,37 @@ MCPSvr 是从 [5ire](http://github.com/nanbingxyz/5ire) 衍生出的一个项目
 1. `key` 不区分大小写且必须唯一，并以英文字母开头。新增条目请使用英文字母和数字。
 2. `name` 可选，省略时会显示 `key`。
 3. `env` 和 `homepage` 可选。
+4. `category` 必填。按下表原样填写一个小写英文分类值，使用 JSON 字符串。
+
+### 如何选择分类
+
+从用户为什么会安装这个 Server 出发，按它的主要用途选择。如果它有多项能力，以项目文档重点介绍的用途为准。例如，PostgreSQL 连接器归入 Data & Analytics，Notion 工作区连接器归入 Knowledge & Documents，航班查询归入 Maps & Travel。如果表中没有合适的分类，可以在 PR 中提议新增。
+
+| 分类值 | 首页标签 | 适用场景 |
+| --- | --- | --- |
+| `ai-and-agents` | AI & Agents | AI 模型调用、Agent 框架、记忆、评测和 MCP 发现 |
+| `blockchain` | Blockchain | 链上数据、钱包、智能合约和 DeFi |
+| `browser-and-desktop` | Browser & Desktop | 浏览器与设备自动化、截图、本地文件和终端操作 |
+| `cloud-and-devops` | Cloud & DevOps | 托管、部署、基础设施管理和生产监控 |
+| `commerce-and-logistics` | Commerce & Logistics | 购物、订单、发货、履约和配送 |
+| `communication` | Communication | 邮件、即时消息、通话、会议和团队会议记录 |
+| `data-and-analytics` | Data & Analytics | 数据库、SQL、数据管道和通用分析 |
+| `developer-tools` | Developer Tools | 代码、版本控制、API 文档和软件测试 |
+| `education` | Education | 学习平台、课程、辅导和学业测评 |
+| `finance` | Finance | 银行、金融行情、投资、房贷和税务计算 |
+| `jobs-and-recruiting` | Jobs & Recruiting | 职位搜索、求职申请、候选人搜索和招聘 |
+| `knowledge-and-documents` | Knowledge & Documents | 笔记、知识库、文档分享和知识检索 |
+| `legal-and-compliance` | Legal & Compliance | 法律检索、合同审阅和监管合规 |
+| `maps-and-travel` | Maps & Travel | 地理编码、导航、航班、酒店和租车 |
+| `marketing-and-sales` | Marketing & Sales | 广告、SEO、客户调研、CRM、销售拓展和社媒发布 |
+| `media-and-design` | Media & Design | 图像、音频、视频、字幕和 3D 素材的制作与编辑 |
+| `productivity` | Productivity | 任务、项目、日历、办公套件和跨应用工作流 |
+| `science-and-health` | Science & Health | 科学文献、科研工具和健康信息 |
+| `security-and-identity` | Security & Identity | 威胁情报、访问控制、凭据和安全审计 |
+| `smart-home-and-iot` | Smart Home & IoT | 联网设备、家庭自动化和传感器 |
+| `sports-and-entertainment` | Sports & Entertainment | 体育比分与赛程，以及游戏、节目或活动发现 |
+| `utilities` | Utilities | 时区换算、文件格式转换等通用辅助工具 |
+| `web-search` | Web Search | 公开网页搜索、抓取和内容提取 |
 
 ### 用户自定义参数
 
@@ -58,6 +92,7 @@ MCPSvr 是从 [5ire](http://github.com/nanbingxyz/5ire) 衍生出的一个项目
 {
     "name": "File System",
     "key": "FileSystem",
+    "category": "browser-and-desktop",
     "command": "npx",
     "description": "The server will only allow operations within directories specified via args.",
     "args": [

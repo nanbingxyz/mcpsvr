@@ -1,5 +1,6 @@
 {
   "key": "MySQL",
+  "category": "data-and-analytics",
   "command": "npx",
   "description": "An MCP server gives LLMs read - only access to MySQL databases for schema inspection and query execution.",
   "args": [

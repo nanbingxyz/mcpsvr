@@ -1,6 +1,7 @@
 {
   "name": "Zerolab Toolbox",
   "key": "ZerolabToolbox",
+  "category": "utilities",
   "command": "uvx",
   "description": "A set of tools to enhance LLM through MCP protocols. View our homepage for more information.",
   "args": [

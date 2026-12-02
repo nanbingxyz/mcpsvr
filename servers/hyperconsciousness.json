@@ -1,6 +1,7 @@
 {
   "name": "Hyperconsciousness",
   "key": "Hyperconsciousness",
+  "category": "security-and-identity",
   "description": "Developer-alpha Rust MCP server for signed, encrypted, append-only knowledge with scoped, expiring grants. Build from source, put hc on the MCP client PATH, and initialize a store and read grant using the README before connecting.",
   "command": "hc",
   "args": [

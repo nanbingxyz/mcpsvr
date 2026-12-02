@@ -1,5 +1,6 @@
 {
   "key": "Web",
+  "category": "web-search",
   "command": "uvx",
   "description": "A Model Context Protocol server that provides web content fetching capabilities",
   "args": [

@@ -1,6 +1,7 @@
 {
   "name": "Tendem",
   "key": "Tendem",
+  "category": "productivity",
   "description": "Delegate tasks to vetted human experts - research, writing, analysis, and data work.",
   "command": "npx",
   "args": [

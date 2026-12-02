@@ -1,6 +1,7 @@
 {
   "name": "Neon",
   "key": "Neon",
+  "category": "data-and-analytics",
   "command": "npx",
   "description": "Neon's official MCP server that provides access to Neon databases",
   "args": [

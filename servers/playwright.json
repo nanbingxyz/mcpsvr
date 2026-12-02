@@ -1,6 +1,7 @@
 {
   "name": "Playwright MCP",
   "key": "playwright",
+  "category": "browser-and-desktop",
   "description": "Model Context Protocol server providing LLM-driven browser automation via Playwright’s accessibility snapshots.",
   "command": "npx",
   "args": [

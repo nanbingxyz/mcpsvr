@@ -1,6 +1,7 @@
 {
   "name": "Bowmark",
   "key": "Bowmark",
+  "category": "web-search",
   "description": "Bowmark: live structured data from 750+ websites (LinkedIn, X, Instagram, Reddit, YouTube and more) through a library of tested functions: find one with get_library, call it with run, get JSON back. Remote MCP at https://api.bowmark.ai/mcp. Needs a Bowmark API key; starts with a free $10.",
   "command": "npx",
   "args": [

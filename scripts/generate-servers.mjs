@@ -3,6 +3,7 @@ import { readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "no
 const source = new URL("../servers/", import.meta.url);
 const output = new URL("../public/servers.json", import.meta.url);
 const temporaryOutput = new URL(`../.servers-${process.pid}.json.tmp`, import.meta.url);
+const categories = Object.keys(JSON.parse(readFileSync(new URL("../lib/server-categories.json", import.meta.url), "utf8")));
 const servers = new Map();
 
 for (const entry of readdirSync(source, { withFileTypes: true })) {
@@ -19,6 +20,10 @@ for (const entry of readdirSync(source, { withFileTypes: true })) {
 
   if (typeof server?.key !== "string" || !/^[a-z][a-z0-9]*(?:[ -][a-z0-9]+)*$/i.test(server.key)) {
     throw new Error(`servers/${filename}: expected a key starting with a letter, with letters, digits, or single spaces or hyphens as separators`);
+  }
+
+  if (!categories.includes(server.category)) {
+    throw new Error(`servers/${filename}: category is required and must be one of: ${categories.join(", ")}`);
   }
 
   const key = server.key.toLowerCase();

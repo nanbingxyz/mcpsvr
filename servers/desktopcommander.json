@@ -1,6 +1,7 @@
 {
   "name": "Desktop Commander",
   "key": "DesktopCommander",
+  "category": "browser-and-desktop",
   "command": "npx",
   "description": "Search, update, manage files and run terminal commands with AI.",
   "args": [

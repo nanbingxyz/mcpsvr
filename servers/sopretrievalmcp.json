@@ -1,6 +1,7 @@
 {
   "name": "SOP Retrieval MCP",
   "key": "SopRetrievalMcp",
+  "category": "knowledge-and-documents",
   "description": "Self-serve SOP retrieval for AI agents: query versioned SOP documents and get cited sections back. Local stdio MCP, MIT, pip install sop-retrieval-mcp.",
   "command": "python3",
   "args": [

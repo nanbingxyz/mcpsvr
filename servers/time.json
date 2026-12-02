@@ -1,5 +1,6 @@
 {
   "key": "Time",
+  "category": "utilities",
   "command": "uvx",
   "description": "A Model Context Protocol server providing tools for time queries and timezone conversions for LLMs",
   "args": [

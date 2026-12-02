@@ -1,6 +1,7 @@
 {
   "name": "Apple Notes",
   "key": "AppleNotes",
+  "category": "knowledge-and-documents",
   "command": "uvx",
   "description": "The server implements the ability to read and write to your Apple Notes. Require Python>=3.12.",
   "args": [

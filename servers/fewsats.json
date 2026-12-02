@@ -1,6 +1,7 @@
 {
   "name": "Fewsats ",
   "key": "Fewsats",
+  "category": "commerce-and-logistics",
   "description": "Enable AI Agents to purchase anything in a secure way",
   "command": "uvx",
   "args": [

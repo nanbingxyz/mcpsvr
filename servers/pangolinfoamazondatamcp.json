@@ -1,6 +1,7 @@
 {
   "name": "Pangolinfo Amazon Data MCP",
   "key": "pangolinfoAmazonDataMcp",
+  "category": "commerce-and-logistics",
   "description": "Official MCP bridge for 19 Amazon commerce and market intelligence tools: product search and details, reviews, delivery estimates, best sellers, new releases, seller catalogs, category products and Rufus recommendations, category discovery/metrics/niche filtering, plus WIPO design-patent and litigation-risk search, Google SERP/AI Overview search, Google Trends and Google Maps local search. Read-only by design; forwards calls to Pangolinfo's hosted service without storing API keys or result data.",
   "command": "npx",
   "args": [

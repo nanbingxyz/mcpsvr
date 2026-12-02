@@ -1,6 +1,7 @@
 {
   "name": "Dreamtune",
   "key": "Dreamtune",
+  "category": "ai-and-agents",
   "description": "Access AI models, tool APIs, GPU compute and request logs through a Dreamtune workspace. Requires Node.js 22.20+, a scoped workspace API key and prepaid credit for paid operations.",
   "command": "npx",
   "args": [

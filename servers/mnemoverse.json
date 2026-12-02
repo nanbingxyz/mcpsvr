@@ -1,6 +1,7 @@
 {
   "name": "Mnemoverse",
   "key": "Mnemoverse",
+  "category": "ai-and-agents",
   "command": "npx",
   "description": "Hosted long-term memory for AI agents over MCP. Rating a recalled memory as helpful or misleading re-ranks what comes back next. Shared rooms (beta) let several agents work from one memory. Sign in with your Mnemoverse account in the browser on first use, no API key to paste; the free plan has 1,000 queries a day, no credit card.",
   "args": [

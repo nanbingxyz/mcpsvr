@@ -1,6 +1,7 @@
 {
   "name": "AgentCraft",
   "key": "AgentCraft",
+  "category": "ai-and-agents",
   "description": "AgentCraft is a partner product of Crafted™. Our AI Agent framework allows you to deploy intelligent agents that understand, learn, and evolve with your business needs. It provides premade and custom AI agents for enterprises, ensuring secure and scalable solutions.",
   "command": "python",
   "args": [

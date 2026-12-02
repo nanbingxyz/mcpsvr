@@ -1,6 +1,7 @@
 {
   "name": "Readwise",
   "key": "Readwise",
+  "category": "knowledge-and-documents",
   "command": "npx",
   "description": "This project is a local MCP server designed to act as a bridge between LLM clients (such as 5ire) and Readwise.",
   "args": [

@@ -1,6 +1,7 @@
 {
   "name": "ibara",
   "key": "ibara",
+  "category": "browser-and-desktop",
   "description": "Computer use on Omarchy computers you own: browser and desktop access for an existing MCP agent. Requires ibara installed on the Omarchy client and a paired Omarchy computer; configure access and read the linked setup before use.",
   "command": "ibara",
   "args": [

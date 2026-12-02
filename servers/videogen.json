@@ -1,6 +1,7 @@
 {
   "name": "VideoGen",
   "key": "VideoGen",
+  "category": "media-and-design",
   "description": "Create editable AI videos, product ads, images and voiceovers, edit projects, and export MP4s. Hosted Streamable HTTP MCP; requires your own VideoGen API key and account credits for generation.",
   "url": "https://mcp.videogen.io/mcp",
   "headers": {

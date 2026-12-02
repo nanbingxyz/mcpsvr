@@ -1,6 +1,7 @@
 {
   "name": "Sem",
   "key": "Sem",
+  "category": "developer-tools",
   "description": "Local code symbol lookup, source search, structural diffs and impact analysis. Writes a local index; validation tools can execute commands. Use trusted checkouts; SEM_REPO is not a sandbox.",
   "command": "npx",
   "args": [

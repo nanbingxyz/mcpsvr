@@ -1,5 +1,6 @@
 {
   "key": "Obsidian",
+  "category": "knowledge-and-documents",
   "command": "npx",
   "description": "Read and search through your Obsidian vault or any directory containing Markdown notes.",
   "args": [

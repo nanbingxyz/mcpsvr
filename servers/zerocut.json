@@ -1,6 +1,7 @@
 {
   "name": "ZeroCut",
   "key": "ZeroCut",
+  "category": "media-and-design",
   "command": "npx",
   "description": "ZeroCut is a tool to create videos using AI",
   "args": [

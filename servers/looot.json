@@ -1,6 +1,7 @@
 {
   "name": "looot",
   "key": "looot",
+  "category": "marketing-and-sales",
   "description": "One API key and prepaid balance for 2,500+ data endpoints: work email, phone, company and people enrichment, Google SERP, web pages. Pay per call.",
   "command": "npx",
   "args": [

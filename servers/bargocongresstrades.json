@@ -1,6 +1,7 @@
 {
   "name": "Bargo Congress Trades",
   "key": "BargoCongressTrades",
+  "category": "finance",
   "description": "Read-only access to normalized U.S. House and Senate STOCK Act disclosures, with filters for ticker, member, chamber, transaction type, and date.",
   "command": "npx",
   "args": [

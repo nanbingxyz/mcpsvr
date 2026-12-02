@@ -1,5 +1,6 @@
 {
   "key": "SolidPing",
+  "category": "cloud-and-devops",
   "command": "npx",
   "description": "Uptime and synthetic monitoring: create, run and diagnose checks, read results and incidents, manage status pages and maintenance windows.",
   "args": [

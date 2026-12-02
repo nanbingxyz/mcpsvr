@@ -1,6 +1,7 @@
 {
   "name": "Zaptu",
   "key": "Zaptu",
+  "category": "commerce-and-logistics",
   "description": "Zaptu: request a local US home-service pro (plumbing, cleaning, pest control) via a contact request; remote MCP at https://api.zaptu.ai/mcp.",
   "command": "npx",
   "args": [

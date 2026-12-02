@@ -1,6 +1,7 @@
 {
   "name": "Home Assistant",
   "key": "HomeAssistant",
+  "category": "smart-home-and-iot",
   "command": "uvx",
   "description": "Provides access to control Home Assistant devices and services using the MCP server integration.",
   "args": [

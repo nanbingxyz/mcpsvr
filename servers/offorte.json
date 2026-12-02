@@ -1,6 +1,7 @@
 {
   "name": "Offorte Proposal Software",
   "key": "Offorte",
+  "category": "marketing-and-sales",
   "command": "npx",
   "description": "Offorte Proposal Software MCP server enables creation and sending of business proposals.",
   "args": [

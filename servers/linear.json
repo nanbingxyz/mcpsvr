@@ -1,5 +1,6 @@
 {
   "key": "Linear",
+  "category": "productivity",
   "command": "npx",
   "description": "This server allowing LLMs to interact with Linear issues.",
   "args": [

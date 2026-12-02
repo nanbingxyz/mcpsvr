@@ -1,6 +1,7 @@
 {
   "name": "Omentir",
   "key": "Omentir",
+  "category": "marketing-and-sales",
   "description": "LinkedIn prospecting and outreach: find and score leads, draft messages, run human-paced campaigns and answer replies. Hosted server, signs in with OAuth in the browser. The agent never sees your LinkedIn password.",
   "command": "npx",
   "args": [

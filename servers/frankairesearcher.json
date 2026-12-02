@@ -1,6 +1,7 @@
 {
   "name": "Frank AI Researcher",
   "key": "FrankAIResearcher",
+  "category": "marketing-and-sales",
   "description": "AI-moderated voice interviews with your own customers: create a research study, edit and publish it, then list and read the interviews. 50+ languages. Hosted server; sign in with OAuth. Free plan with 60 voice minutes a month.",
   "command": "npx",
   "args": [

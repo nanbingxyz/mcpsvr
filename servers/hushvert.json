@@ -1,6 +1,7 @@
 {
   "name": "hushvert",
   "key": "Hushvert",
+  "category": "utilities",
   "description": "File conversion for AI agents over the hushvert hosted API: office docs to PDF, PDF to Word, document interchange (Markdown/HTML/EPUB/LaTeX), and audio/video transcodes.",
   "command": "npx",
   "args": [

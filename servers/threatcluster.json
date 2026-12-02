@@ -1,6 +1,7 @@
 {
   "name": "ThreatCluster",
   "key": "ThreatCluster",
+  "category": "security-and-identity",
   "description": "Threat intelligence for agents: clustered incident records, validated IOCs, CVEs with KEV/EPSS/exploit status, ransomware leak-site victims and entity profiles. 10 tools over the ThreatCluster public API. Free API key at https://threatcluster.io.",
   "command": "npx",
   "args": [

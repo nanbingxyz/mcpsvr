@@ -1,6 +1,7 @@
 {
   "name": "SkyAccess",
   "key": "SkyAccess",
+  "category": "maps-and-travel",
   "description": "Search 5,000+ live empty leg flights, get charter price estimates and booking links. No account or API key.",
   "command": "npx",
   "args": [

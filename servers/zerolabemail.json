@@ -1,6 +1,7 @@
 {
   "name": "Zerolab Email",
   "key": "ZerolabEmail",
+  "category": "communication",
   "command": "uvx",
   "description": "MCP Server for Email fetching and sending. Use uvx mcp-email-server ui to get started",
   "args": [

@@ -1,6 +1,7 @@
 {
   "name": "Lokka - Microsoft Graph",
   "key": "Lokka",
+  "category": "productivity",
   "command": "npx",
   "description": "Lokka ia an MCP server for the Microsoft Graph API and can be used to query and manage resources in your Microsoft 365 tenant. This MCP server supports all Microsoft Graph APIs including update operations (limited by the permissions you grant to the app).",
   "args": [

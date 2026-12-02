@@ -1,6 +1,7 @@
 {
   "name": "BlockVectra MCP",
   "key": "BlockVectra",
+  "category": "blockchain",
   "description": "Node.js 22+; network required. Keyless docs and chain discovery; authenticated RPC and data tools require users to configure their own BLOCKVECTRA_API_KEY in their local client environment.",
   "command": "npx",
   "args": [

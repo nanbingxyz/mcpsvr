@@ -1,6 +1,7 @@
 {
   "name": "Wiro AI",
   "key": "WiroAI",
+  "category": "ai-and-agents",
   "description": "Search, price and run 1,000+ image, video, audio and LLM models on Wiro AI, chain them into workflows, and deploy and message AI agents. Hosted remote MCP; needs a Wiro API key, and runs are billed from your Wiro wallet.",
   "url": "https://mcp.wiro.ai/v1",
   "headers": {

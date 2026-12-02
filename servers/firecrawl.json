@@ -1,6 +1,7 @@
 {
   "name": "Firecrawl",
   "key": "FireCrawl",
+  "category": "web-search",
   "command": "npx",
   "description": "A MCP server implementation that integrates with Firecrawl for web scraping capabilities.",
   "args": [

@@ -1,5 +1,6 @@
 {
   "key": "BioMCP",
+  "category": "science-and-health",
   "name": "BioMCP",
   "description": "Biomedical Model Context Protocol server providing access to PubMed, ClinicalTrials.gov, and MyVariant.info.",
   "command": "uvx",

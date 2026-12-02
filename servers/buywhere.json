@@ -1,6 +1,7 @@
 {
   "name": "BuyWhere",
   "key": "BuyWhere",
+  "category": "commerce-and-logistics",
   "command": "npx",
   "description": "BuyWhere MCP server - product catalog tools for Claude Desktop, Cursor, and other MCP-compatible agents. Search and compare products across US, Singapore, and SEA markets.",
   "args": [

@@ -1,6 +1,7 @@
 {
   "name": "Clema",
   "key": "Clema",
+  "category": "data-and-analytics",
   "description": "Clema is an AI analyst for higher-ed institutional research (IR) teams. Work the IR data request queue (list, read, create and update tickets) and query the public IPEDS and College Scorecard datasets with read-only SQL. Hosted server; sign in with OAuth. Needs a paid Clema plan; free trial available.",
   "command": "npx",
   "args": [

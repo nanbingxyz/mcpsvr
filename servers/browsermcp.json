@@ -1,6 +1,7 @@
 {
   "name": "Browsermcp",
   "key": "Browsermcp",
+  "category": "browser-and-desktop",
   "description": "The MCP server for automating your browser. Before using this server, please ensure that you have installed the Browser MCP extension.",
   "command": "npx",
   "args": [

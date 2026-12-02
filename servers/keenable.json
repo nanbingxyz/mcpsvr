@@ -1,6 +1,7 @@
 {
   "name": "Keenable",
   "key": "Keenable",
+  "category": "web-search",
   "description": "Remote MCP server for web search and fetching pages as clean markdown (search_web_pages, fetch_page_content). No account or API key required.",
   "command": "npx",
   "args": [
