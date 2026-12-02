@@ -1207,6 +1207,16 @@
     "homepage": "https://github.com/EnesCinr/twitter-mcp"
   },
   {
+    "name": "VideoGen",
+    "key": "VideoGen",
+    "description": "Create editable AI videos, product ads, images and voiceovers, edit projects, and export MP4s. Hosted Streamable HTTP MCP; requires your own VideoGen API key and account credits for generation.",
+    "url": "https://mcp.videogen.io/mcp",
+    "headers": {
+      "Authorization": "Bearer {{apiKey@string::VideoGen API key from https://app.videogen.io/api, without Bearer prefix}}"
+    },
+    "homepage": "https://videogen.io/videogen-mcp"
+  },
+  {
     "name": "Warmerly",
     "key": "Warmerly",
     "description": "Email warmup and cold outreach: mailbox health and warmup, SPF/DKIM/DMARC checks, placement tests, lead search, draft campaigns and inbox reply triage. Hosted server; sign in with a Warmerly account (OAuth, free plan available).",
@@ -1893,5 +1903,27 @@
       "https://cheapcarent.com/mcp"
     ],
     "homepage": "https://cheapcarent.com/developers"
+  },
+  {
+    "name": "chempane",
+    "key": "Chempane",
+    "description": "Chemistry panel for Claude Desktop (formerly chemdraw-mcp): draws molecules from names or SMILES as 2D structures (PNG/SVG) and rotatable 3D models with RDKit, plus reaction schemes, SN1/SN2/Fischer esterification mechanisms and protein cartoons from the PDB or AlphaFold. Unofficial, not affiliated with Revvity.",
+    "command": "uvx",
+    "args": [
+      "chempane"
+    ],
+    "homepage": "https://github.com/chempane/chempane"
+  },
+  {
+    "name": "MSG91",
+    "key": "MSG91",
+    "description": "MSG91 is a cloud communication platform: search the MSG91 docs and call its APIs for SMS, WhatsApp, email, voice calls and OTP verification from your AI assistant. Hosted server; sign in with OAuth.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.msg91.com/mcp"
+    ],
+    "homepage": "https://msg91.com/"
   }
 ]
