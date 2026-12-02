@@ -1893,6 +1893,18 @@
     "homepage": "https://docstar.io"
   },
   {
+    "name": "CheapCarRent Search",
+    "key": "CheapCarRentSearch",
+    "description": "List CheapCarRent pickup cities and airports, then search live car rental offers from local companies (15,000 pickup points in 46 countries, 19 languages). Hosted remote MCP; Streamable HTTP, no authentication, read-only tools list_locations and search_cars.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://cheapcarent.com/mcp"
+    ],
+    "homepage": "https://cheapcarent.com/developers"
+  },
+  {
     "name": "chempane",
     "key": "Chempane",
     "description": "Chemistry panel for Claude Desktop (formerly chemdraw-mcp): draws molecules from names or SMILES as 2D structures (PNG/SVG) and rotatable 3D models with RDKit, plus reaction schemes, SN1/SN2/Fischer esterification mechanisms and protein cartoons from the PDB or AlphaFold. Unofficial, not affiliated with Revvity.",
