@@ -1881,5 +1881,15 @@
       "https://mcp.docstar.io/mcp"
     ],
     "homepage": "https://docstar.io"
+  },
+  {
+    "name": "Semurg Memory",
+    "key": "SemurgMemory",
+    "description": "Memory your AI agents keep across sessions, shared by every agent you connect: facts, relationships and documents in a knowledge graph with vector search. Every answer cites its source or says nothing is stored. Hosted remote MCP (Semurg Cloud); needs a Semurg Cloud key. You can also run your own node on Linux, where the first node is free.",
+    "url": "https://one.semurg.io/v1/api/mcp",
+    "headers": {
+      "Authorization": "Bearer {{apiKey@string::Semurg Cloud key from https://one.semurg.io/cloud, without Bearer prefix}}"
+    },
+    "homepage": "https://github.com/One-Semurg/semurg-mcp"
   }
 ]
