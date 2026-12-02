@@ -81,12 +81,7 @@ body {
 .header {
     background: #fff;
 }
-@media (max-width: 640px) {
-    .header {
-        background: url('/grid.png') no-repeat center center;
-        background-size: 100%;
-    }
-}
+
 .servers {
     display: grid;
     grid-template-columns: repeat(

@@ -30,19 +30,19 @@ const catalog = allServers
     (a.name || a.key).localeCompare(b.name || b.key),
   );
 const catalogCategories = new Set(catalog.map(({ category }) => category));
-const availableCategories = Object.entries(categoryLabels).filter(([category]) =>
-  catalogCategories.has(category),
+const availableCategories = Object.entries(categoryLabels).filter(
+  ([category]) => catalogCategories.has(category),
 );
 const categoryButtonClass =
-  "min-h-9 rounded-full border border-stone-200 bg-white px-2.5 py-1.5 text-[13px] font-medium text-stone-700 transition-colors hover:border-stone-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-700 aria-pressed:border-stone-800 aria-pressed:bg-stone-800 aria-pressed:text-white sm:px-3.5 sm:text-sm";
+  "min-h-9 rounded-full border border-stone-200 bg-white px-2 py-0.5 smpx-2.5 sm:py-1.5 text-xs sm:text-[13px] font-medium text-stone-700 transition-colors hover:border-stone-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-700 aria-pressed:border-stone-800 aria-pressed:bg-stone-800 aria-pressed:text-white sm:px-3.5 sm:text-sm";
 
 export default function Home() {
   const [keywords, setKeywords] = useState<string[]>([]);
   const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
   const [open, setOpen] = useState(false);
-  const [server, setServer] = useState<(typeof catalog)[number]["config"] | null>(
-    null,
-  );
+  const [server, setServer] = useState<
+    (typeof catalog)[number]["config"] | null
+  >(null);
   const onSearch = useCallback((words: string[]) => {
     setKeywords(words.map((word) => word.toLowerCase()));
   }, []);
@@ -57,14 +57,18 @@ export default function Home() {
 
   const searchPattern = useMemo(() => {
     if (keywords.length === 0) return null;
-    const escaped = keywords.map((word) => word.replace(/[.*+?^${}|[\]\\]/g, "\\$&"));
+    const escaped = keywords.map((word) =>
+      word.replace(/[.*+?^${}|[\]\\]/g, "\\$&"),
+    );
     return new RegExp("(" + escaped.join("|") + ")", "gi");
   }, [keywords]);
 
   const highlightText = (text: string) =>
     searchPattern
       ? text.split(searchPattern).map((part, index) =>
-          index % 2 === 0 ? part : (
+          index % 2 === 0 ? (
+            part
+          ) : (
             <mark className="highlight" key={index}>
               {part}
             </mark>
@@ -73,12 +77,17 @@ export default function Home() {
       : text;
 
   const servers = catalog.filter(({ category, config }) => {
-    if (selectedCategories.length > 0 && !selectedCategories.includes(category)) {
+    if (
+      selectedCategories.length > 0 &&
+      !selectedCategories.includes(category)
+    ) {
       return false;
     }
     const name = (config.name || config.key).toLowerCase();
     const description = (config.description || "").toLowerCase();
-    return keywords.every((word) => name.includes(word) || description.includes(word));
+    return keywords.every(
+      (word) => name.includes(word) || description.includes(word),
+    );
   });
 
   return (
@@ -133,49 +142,50 @@ export default function Home() {
           </div>
         </div>
         <div className="header">
-          <div className="relative hidden overflow-hidden md:block">
-            <RetroGrid className="inset-0" />
-            <div className="relative">
+          <div className="relative overflow-hidden ">
+            <RetroGrid className="inset-0 hidden md:block" />
+            <div className="relative px-4 md:px-0 ">
               <HeroText />
             </div>
-          </div>
-          <p className="px-4 py-8 text-center text-3xl font-bold sm:text-4xl md:hidden">
-            Discover Exceptional MCP Servers
-          </p>
-        </div>
-        <div
-          role="group"
-          aria-label="Filter by category"
-          className="mx-auto mb-2 flex max-w-5xl flex-wrap justify-center gap-1.5 px-4 sm:gap-2"
-        >
-          <button
-            type="button"
-            aria-pressed={selectedCategories.length === 0}
-            className={categoryButtonClass}
-            onClick={() => setSelectedCategories([])}
-          >
-            All categories
-          </button>
-          {availableCategories.map(([category, label]) => (
-            <button
-              key={category}
-              type="button"
-              aria-pressed={selectedCategories.includes(category)}
-              className={categoryButtonClass}
-              onClick={() => toggleCategory(category)}
+            <div
+              role="group"
+              aria-label="Filter by category"
+              className="mx-auto mb-2 sm:mb-6 flex max-w-5xl flex-wrap justify-center gap-1.5 px-4 sm:gap-2 -mt-6 sm:-mt-4"
             >
-              {label}
-            </button>
-          ))}
+              <button
+                type="button"
+                aria-pressed={selectedCategories.length === 0}
+                className={categoryButtonClass}
+                onClick={() => setSelectedCategories([])}
+              >
+                All categories
+              </button>
+              {availableCategories.map(([category, label]) => (
+                <button
+                  key={category}
+                  type="button"
+                  aria-pressed={selectedCategories.includes(category)}
+                  className={categoryButtonClass}
+                  onClick={() => toggleCategory(category)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
         </div>
       </header>
       <main className="w-full flex-grow px-4">
         <p
           role="status"
-          className={servers.length > 0 ? "sr-only" : "py-12 text-center text-stone-600"}
+          className={
+            servers.length > 0 ? "sr-only" : "py-12 text-center text-stone-600"
+          }
         >
           {servers.length > 0
-            ? (servers.length === 1 ? "1 server found" : servers.length + " servers found")
+            ? servers.length === 1
+              ? "1 server found"
+              : servers.length + " servers found"
             : "No servers match your search and category filters."}
         </p>
         <div className="servers grid justify-items-start gap-4">
