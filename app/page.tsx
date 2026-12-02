@@ -35,7 +35,7 @@ const availableCategories = [...categoryNames].filter(
   ([category]) => catalogCategories.has(category),
 );
 const categoryButtonClass =
-  "min-h-9 rounded-full border border-stone-200 bg-white px-2 py-0.5 smpx-2.5 sm:py-1.5 text-xs sm:text-[13px] font-medium text-stone-700 transition-colors hover:border-stone-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-700 aria-pressed:border-stone-800 aria-pressed:bg-stone-800 aria-pressed:text-white sm:px-3.5 sm:text-sm";
+  "min-h-6 rounded-full border border-stone-200 bg-white px-2 py-0.5 sm:px-2.5 sm:py-1.5 text-[11px] font-medium text-stone-700 transition-colors hover:border-stone-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-700 aria-pressed:border-stone-800 aria-pressed:bg-stone-800 aria-pressed:text-white sm:px-3.5 sm:text-sm";
 
 function CopyServerButton({ config }: { config: (typeof catalog)[number]["config"] }) {
   const [label, setLabel] = useState<"Copy" | "Copied" | "Copy failed">("Copy");
@@ -181,7 +181,7 @@ export default function Home() {
             <div
               role="group"
               aria-label="Filter by category"
-              className="mx-auto mb-2 sm:mb-6 flex max-w-5xl flex-wrap justify-center gap-1.5 px-4 sm:gap-2 -mt-6 sm:-mt-4"
+              className="mx-auto mb-2 sm:mb-6 flex max-w-5xl flex-wrap justify-center gap-1.5 px-4 sm:gap-2"
             >
               <button
                 type="button"

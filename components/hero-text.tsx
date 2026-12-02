@@ -5,7 +5,7 @@ import { TextRotate } from "@/components/ui/text-rotate"
 
 export default function HeroText() {
   return (
-    <div className="w-full h-full text-2xl sm:text-3xl md:text-5xl flex flex-row items-center justify-center font-overusedGrotesk dark:text-muted text-foreground font-light overflow-hidden p-12 sm:p-14 md:p-14">
+    <div className="w-full h-full font-light sm:font-bold text-[22px] sm:text-3xl md:text-5xl flex flex-row items-center justify-center font-overusedGrotesk dark:text-muted text-foreground overflow-hidden py-8 px-12 sm:px-14 sm:py-10 md:px-14 md:py-12">
       <LayoutGroup>
         <motion.p className="flex whitespace-pre" layout>
           <motion.span
