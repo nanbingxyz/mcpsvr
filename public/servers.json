@@ -1973,5 +1973,12 @@
       "Authorization": "Bearer {{apiKey@string::Genaya API key with Allow MCP on (Settings > Developer in Genaya), without Bearer prefix}}"
     },
     "homepage": "https://developer.genaya.com/mcp"
+  },
+  {
+    "name": "Weeple Logistics Tools",
+    "key": "WeepleLogistics",
+    "description": "217 free logistics calculators (CFT, CBM, volumetric and chargeable weight, truck and part-load freight, container loading, Indian customs duty, GST), India pincode search and prefilled transport quote links. Hosted remote MCP, read-only, no API key or sign-in.",
+    "url": "https://www.weeple.in/mcp",
+    "homepage": "https://www.weeple.in/tools/mcp-server"
   }
 ]
