@@ -1,0 +1,11 @@
+{
+  "name": "Desktop Commander",
+  "key": "DesktopCommander",
+  "command": "npx",
+  "description": "Search, update, manage files and run terminal commands with AI.",
+  "args": [
+    "-y",
+    "@wonderwhy-er/desktop-commander"
+  ],
+  "homepage": "https://github.com/wonderwhy-er/DesktopCommanderMCP"
+}

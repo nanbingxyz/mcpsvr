@@ -1,0 +1,12 @@
+{
+  "name": "Aeon",
+  "key": "Aeon",
+  "description": "Run and manage your Aeon autonomous agent from chat: skills, runs, memory, strategy, packs and settings. Hosted server; sign in with GitHub (OAuth) and pick which agent the client may use.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://www.aeon.fun/connect/mcp"
+  ],
+  "homepage": "https://www.aeon.fun/connect"
+}

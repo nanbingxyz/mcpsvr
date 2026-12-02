@@ -1,0 +1,11 @@
+{
+  "key": "SolidPing",
+  "command": "npx",
+  "description": "Uptime and synthetic monitoring: create, run and diagnose checks, read results and incidents, manage status pages and maintenance windows.",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://solidping.io/api/v1/mcp"
+  ],
+  "homepage": "https://github.com/fclairamb/solidping"
+}

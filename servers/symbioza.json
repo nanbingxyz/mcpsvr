@@ -1,0 +1,12 @@
+{
+  "name": "Symbioza",
+  "key": "Symbioza",
+  "description": "Symbioza runs a containerized GPU job on a rented cloud machine and hands back the files it writes, under a spending limit the user sets. Estimates are free; a job runs only after the user approves it. The remote Streamable HTTP MCP server uses OAuth 2.1 with dynamic client registration, so mcp-remote opens the browser sign-in on first use; no API key or env var is needed.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://symbioza.dev/mcp"
+  ],
+  "homepage": "https://symbioza.dev"
+}

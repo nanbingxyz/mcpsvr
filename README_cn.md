@@ -12,14 +12,21 @@ MCPSvr 是从 [5ire](http://github.com/nanbingxyz/5ire) 衍生出的一个项目
 
 ## 如何提交
 
-所有的 MCP Servers 目前都存放在 /public/servers.json 中，你可以通过 PR 提交新的 Server.
+每个 MCP Server 在 `servers/` 下有一个独立的 JSON 文件。客户端仍可通过站点的 [`/servers.json`](https://mcpsvr.com/servers.json) 一次获取完整目录。
+
+1. Fork 仓库，在 `servers/` 下直接新建 JSON 文件。文件名取 `key` 的小写形式，空格换成连字符，再加 `.json` 后缀。例如 `MyServer` 对应 `servers/myserver.json`。
+2. 按下方格式在文件中写入一个 JSON 对象。更新已有 Server 时，编辑它对应的文件。
+3. 在仓库根目录运行 `npm run generate:servers`，校验文件并生成全量目录。
+4. 提交 PR，附上对应的 Server 文件和项目主页或文档链接。生成的 `public/servers.json` 由构建流程维护。
+
+全量数组按 `key` 的字母顺序排列，忽略大小写。运行 `npm run dev` 或 `npm run build` 时会自动生成目录。
 
 ### 格式
 
 ```json
 {
   "name": "Server Identifier",
-  "key": "Unique alphanumeric identifier",
+  "key": "MyServer",
   "description": "Concise implementation overview",
   "command": "Execution environment specifier (e.g., uvx, npx, python, node)",
   "args": [
@@ -34,10 +41,9 @@ MCPSvr 是从 [5ire](http://github.com/nanbingxyz/5ire) 衍生出的一个项目
 
 ### 注意事项
 
-1. 请尽量采用字母升序排列
-2. key 必须唯一，由大小写字母和数字组成，且不能以数字开头
-3. name 非必须, 若没有 name 则会显示 key
-4. env 和 homepage 非必须
+1. `key` 不区分大小写且必须唯一，并以英文字母开头。新增条目请使用英文字母和数字。
+2. `name` 可选，省略时会显示 `key`。
+3. `env` 和 `homepage` 可选。
 
 ### 用户自定义参数
 

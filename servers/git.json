@@ -1,0 +1,11 @@
+{
+  "key": "Git",
+  "command": "uvx",
+  "description": "Tools to read, search, and manipulate Git repositories",
+  "args": [
+    "mcp-server-git",
+    "--repository",
+    "{{repoPath@string::Git Repository Path}}"
+  ],
+  "homepage": "https://github.com/modelcontextprotocol/servers"
+}

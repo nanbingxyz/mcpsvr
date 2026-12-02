@@ -1,0 +1,13 @@
+{
+  "key": "Tavily",
+  "command": "npx",
+  "description": "Seamless interaction with the tavily-search and tavily-extract tools",
+  "args": [
+    "-y",
+    "tavily-mcp@0.1.2"
+  ],
+  "env": {
+    "TAVILY_API_KEY": "{{apiKey@string::You can get the API key from https://tavily.com}}"
+  },
+  "homepage": "https://github.com/tavily-ai/tavily-mcp"
+}

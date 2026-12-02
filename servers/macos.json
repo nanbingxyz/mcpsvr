@@ -1,0 +1,10 @@
+{
+  "key": "MacOs",
+  "command": "npx",
+  "description": "A Model Context Protocol server that provides macOS-specific system information and operations.",
+  "args": [
+    "-y",
+    "@mcp-get-community/server-macos"
+  ],
+  "homepage": "https://mcp-get.com/packages/%40mcp-get-community%2Fserver-macos"
+}

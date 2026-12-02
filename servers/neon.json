@@ -1,0 +1,13 @@
+{
+  "name": "Neon",
+  "key": "Neon",
+  "command": "npx",
+  "description": "Neon's official MCP server that provides access to Neon databases",
+  "args": [
+    "-y",
+    "@neondatabase/mcp-server-neon",
+    "init",
+    "{{apiKey@string::NEON_API_KEY}}"
+  ],
+  "homepage": "https://github.com/neondatabase/mcp-server-neon"
+}

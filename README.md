@@ -17,7 +17,7 @@
 
 MCPSvr is a lightweight web directory for Model Context Protocol servers. It helps developers browse available servers, understand how each one is configured, and contribute new entries through pull requests.
 
-The repository centers on a curated `public/servers.json` registry, so MCP clients such as [5ire](http://github.com/nanbingxyz/5ire) can install and run supported servers directly.
+Each server has its own JSON file in `servers/`. MCP clients such as [5ire](http://github.com/nanbingxyz/5ire) can fetch the full registry at [`/servers.json`](https://mcpsvr.com/servers.json) to install and run supported servers directly.
 
 https://github.com/user-attachments/assets/3d1ec8db-2041-4f2d-b72c-eb8ae17ab31c
 
@@ -49,9 +49,9 @@ MCP servers are growing fast, but good discovery is still fragmented. MCPSvr giv
 ├── app/                # Next.js app router pages
 ├── components/         # Reusable UI components
 ├── lib/                # Utility helpers
-├── public/
-│   ├── logo.png
-│   └── servers.json    # Central MCP server registry
+├── public/             # Static assets and generated servers.json
+├── scripts/            # Registry generator
+├── servers/            # One JSON file per MCP server
 └── README_cn.md        # Chinese README
 ```
 
@@ -76,24 +76,25 @@ Then open `http://localhost:3000`.
 ### Build for production
 ```bash
 npm run build
-npm run start
 ```
+
+Serve `out/` with a static web server. The full registry is exported to `out/servers.json`.
 
 ## How to Add a Server
 
-All registered MCP servers are maintained in `public/servers.json`. To contribute a new entry:
+1. Fork the repository and create a JSON file directly under `servers/`. Use the `key` in lowercase as the filename, replace spaces with hyphens, and add the `.json` extension. For example, `MyServer` goes in `servers/myserver.json`.
+2. Put one JSON object in the file using the schema below. When updating an existing server, edit its existing file.
+3. Run `npm run generate:servers` from the repository root to validate the files and regenerate the registry.
+4. Open a pull request with the server's JSON file and a link to the project homepage or documentation. The generated `public/servers.json` is excluded from version control.
 
-1. Fork the repository
-2. Add or update a server object in `public/servers.json`
-3. Keep keys consistently ordered
-4. Open a pull request with links to the project homepage or docs
+The generator sorts the published array alphabetically by `key`, ignoring case. `npm run dev` and `npm run build` both run it automatically at startup.
 
 ## Server Schema
 
 ```json
 {
   "name": "Server Identifier",
-  "key": "Unique alphanumeric identifier",
+  "key": "MyServer",
   "description": "Concise implementation overview",
   "command": "Execution environment specifier (for example uvx, npx, python, node)",
   "args": [
@@ -107,7 +108,7 @@ All registered MCP servers are maintained in `public/servers.json`. To contribut
 ```
 
 ### Field Guidelines
-- `key` must be unique, alphanumeric, and start with a letter
+- `key` is case-insensitively unique and starts with an ASCII letter. Use letters and digits for new entries.
 - `name` is optional and falls back to `key` when omitted
 - `env` and `homepage` are optional but strongly recommended
 - Keep descriptions short and practical so clients can display them cleanly

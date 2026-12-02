@@ -1,0 +1,15 @@
+{
+  "name": "Database Utilities",
+  "key": "DbUtils",
+  "command": "uvx",
+  "description": "A unified database access service supporting PostgreSQL and SQLite. With an abstraction layer design, it provides a simple, unified database operation interface for MCP servers.",
+  "args": [
+    "mcp-dbutils",
+    "--config",
+    "{{configPath@string::/path/to/config.yaml}}"
+  ],
+  "env": {
+    "MCP_DEBUG": "{{debug@string::0 or 1}}"
+  },
+  "homepage": "https://github.com/donghao1393/mcp-dbutils"
+}

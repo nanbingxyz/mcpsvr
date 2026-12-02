@@ -1,0 +1,12 @@
+{
+  "name": "File System",
+  "key": "FileSystem",
+  "command": "npx",
+  "description": "The server will only allow operations within directories specified via args.",
+  "args": [
+    "-y",
+    "@modelcontextprotocol/server-filesystem",
+    "{{dirs@list::directories you about to access. Trailing slash in path required.}}"
+  ],
+  "homepage": "https://github.com/modelcontextprotocol/servers"
+}

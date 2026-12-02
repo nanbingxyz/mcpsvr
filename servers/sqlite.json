@@ -1,0 +1,11 @@
+{
+  "key": "Sqlite",
+  "command": "uvx",
+  "description": "An MCP server using SQLite allows SQL querying, business data analysis, and automatic memo generation.",
+  "args": [
+    "mcp-server-sqlite",
+    "--db-path",
+    "{{dbPath@string::Sqlite database file path}}"
+  ],
+  "homepage": "https://github.com/modelcontextprotocol/servers"
+}

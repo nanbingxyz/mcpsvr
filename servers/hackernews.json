@@ -1,0 +1,10 @@
+{
+  "name": "Hacker News",
+  "key": "HackerNews",
+  "command": "uvx",
+  "description": "The server provides tools for fetching information from Hacker News",
+  "args": [
+    "mcp-hn"
+  ],
+  "homepage": "https://github.com/erithwik/mcp-hn"
+}

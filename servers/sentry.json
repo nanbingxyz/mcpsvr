@@ -1,0 +1,11 @@
+{
+  "key": "Sentry",
+  "command": "uvx",
+  "description": "This server provides tools to inspect error reports, stacktraces, and other debugging information from your Sentry account.",
+  "args": [
+    "mcp-server-sentry",
+    "--auth-token",
+    "{{authToken@string::Get the auth token from https://sentry.io/}}"
+  ],
+  "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/sentry"
+}

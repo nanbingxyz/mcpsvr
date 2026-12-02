@@ -1,0 +1,13 @@
+{
+  "key": "Search1api",
+  "command": "npx",
+  "description": "A Model Context Protocol (MCP) server that provides search and crawl functionality using Search1API.",
+  "args": [
+    "-y",
+    "search1api-mcp"
+  ],
+  "env": {
+    "SEARCH1API_KEY": "{{apiKey@string::Get the api key from www.search1api.com}}"
+  },
+  "homepage": "https://github.com/fatwang2/search1api-mcp"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Caption Checker",
+  "key": "CaptionChecker",
+  "description": "Check SRT and WebVTT captions against Netflix, BBC and DCMP Captioning Key limits: reading speed, line length, lines, time on screen, gaps and overlaps. Runs locally, no key.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "github:markksantos/caption-checker",
+    "--mcp"
+  ],
+  "homepage": "https://www.markstudios.com/tools/caption-checker"
+}

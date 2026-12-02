@@ -1,0 +1,12 @@
+{
+  "name": "EmpirioLabs AI",
+  "key": "EmpirioLabs",
+  "description": "Run 200+ AI models for chat, image, video, speech, music, and 3D generation, plus cited web search, batch and async jobs, GPU Cloud, and hosted agents. Sign in with an EmpirioLabs AI account.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://mcp.empiriolabs.ai/mcp"
+  ],
+  "homepage": "https://docs.empiriolabs.ai/mcp"
+}

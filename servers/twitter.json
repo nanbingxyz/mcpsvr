@@ -1,0 +1,16 @@
+{
+  "key": "Twitter",
+  "command": "npx",
+  "description": "This MCP server allows Clients to interact with Twitter, enabling posting tweets and searching Twitter.",
+  "args": [
+    "-y",
+    "@enescinar/twitter-mcp"
+  ],
+  "env": {
+    "API_KEY": "{{apiKey@string::You can get the API_KEY from https://developer.twitter.com/}}",
+    "API_SECRET_KEY": "{{apiSecret@string::You can get the API_SECRET_KEY from https://developer.twitter.com/m}}",
+    "ACCESS_TOKEN": "{{accessToken@string::You can get the ACCESS_TOKEN from https://developer.twitter.com/}}",
+    "ACCESS_TOKEN_SECRET": "{{accessSecret@string::You can get the ACCESS_TOKEN_SECRET from https://developer.twitter.com/}}"
+  },
+  "homepage": "https://github.com/EnesCinr/twitter-mcp"
+}

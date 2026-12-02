@@ -3,8 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build",
+    "dev": "node scripts/generate-servers.mjs && next dev --turbopack",
+    "build": "node scripts/generate-servers.mjs && next build",
+    "generate:servers": "node scripts/generate-servers.mjs",
     "start": "next start",
     "lint": "next lint"
   },

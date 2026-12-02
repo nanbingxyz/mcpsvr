@@ -1,0 +1,11 @@
+{
+  "key": "Obsidian",
+  "command": "npx",
+  "description": "Read and search through your Obsidian vault or any directory containing Markdown notes.",
+  "args": [
+    "-y",
+    "mcp-obsidian",
+    "{{vaultPath@string::Folder where md files are stored}}"
+  ],
+  "homepage": "https://github.com/MarkusPfundstein/mcp-obsidian"
+}

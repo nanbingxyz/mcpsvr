@@ -1,0 +1,10 @@
+{
+  "key": "Time",
+  "command": "uvx",
+  "description": "A Model Context Protocol server providing tools for time queries and timezone conversions for LLMs",
+  "args": [
+    "mcp-server-time",
+    "--local-timezone={{timezone@string::like Asia/Shanghai. You may need install tzdata first}}"
+  ],
+  "homepage": "https://github.com/modelcontextprotocol/servers"
+}

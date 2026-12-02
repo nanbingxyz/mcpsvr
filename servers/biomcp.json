@@ -1,0 +1,12 @@
+{
+  "key": "BioMCP",
+  "name": "BioMCP",
+  "description": "Biomedical Model Context Protocol server providing access to PubMed, ClinicalTrials.gov, and MyVariant.info.",
+  "command": "uvx",
+  "args": [
+    "--from=biomcp-python",
+    "biomcp",
+    "run"
+  ],
+  "homepage": "https://biomcp.org/"
+}

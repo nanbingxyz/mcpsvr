@@ -1,0 +1,10 @@
+{
+  "name": "Browsermcp",
+  "key": "Browsermcp",
+  "description": "The MCP server for automating your browser. Before using this server, please ensure that you have installed the Browser MCP extension.",
+  "command": "npx",
+  "args": [
+    "@browsermcp/mcp@latest"
+  ],
+  "homepage": "https://browsermcp.io"
+}

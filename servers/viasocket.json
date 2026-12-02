@@ -1,0 +1,12 @@
+{
+  "name": "viaSocket",
+  "key": "viaSocket",
+  "description": "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities. Hosted server; sign in with OAuth.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://connect.viasocket.com/mcp"
+  ],
+  "homepage": "https://viasocket.com/"
+}

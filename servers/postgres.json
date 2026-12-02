@@ -1,0 +1,11 @@
+{
+  "key": "Postgres",
+  "command": "npx",
+  "description": "Read-only database access with schema inspection.",
+  "args": [
+    "-y",
+    "@modelcontextprotocol/server-postgres",
+    "{{connectionString@string::like postgresql://localhost/db}}"
+  ],
+  "homepage": "https://github.com/modelcontextprotocol/servers"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Zerolab Toolbox",
+  "key": "ZerolabToolbox",
+  "command": "uvx",
+  "description": "A set of tools to enhance LLM through MCP protocols. View our homepage for more information.",
+  "args": [
+    "mcp-toolbox@latest",
+    "stdio"
+  ],
+  "env": {
+    "FIGMA_API_KEY": "{{apiKey@string::Your figma api key}}"
+  },
+  "homepage": "https://github.com/ai-zerolab/mcp-toolbox"
+}

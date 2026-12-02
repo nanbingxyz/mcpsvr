@@ -1,0 +1,14 @@
+{
+  "name": "Feishu Bot",
+  "key": "FeishuBot",
+  "command": "npx",
+  "description": "A Feishu bot tool based on MCP protocol, which can easily send messages to Feishu group chats.",
+  "args": [
+    "-y",
+    "@topfullstack/mcp-feishu-bot"
+  ],
+  "env": {
+    "FEISHU_BOT_URL": "{{botUrl@string::Feishu bot's Webhook URL, e.g.: https://open.feishu.cn/open-apis/bot/v2/hook/xxx }}"
+  },
+  "homepage": "https://github.com/wxs77577/tfs/tree/main/packages/mcp-feishu-bot"
+}

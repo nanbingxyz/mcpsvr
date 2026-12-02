@@ -1,0 +1,11 @@
+{
+  "name": "Taixuan Semantic Base",
+  "key": "TaixuanSemanticBase",
+  "description": "Three-state semantic translation base with coupling adjudication, for mapping natural language onto structured agent operations. Local stdio MCP, pip install taixuan-semantic-base.",
+  "command": "python3",
+  "args": [
+    "-m",
+    "taixuan_semantic_base"
+  ],
+  "homepage": "https://github.com/tanbopiao/taixuan-semantic-base"
+}

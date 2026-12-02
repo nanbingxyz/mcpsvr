@@ -1,0 +1,11 @@
+{
+  "name": "Agent Eval Engine",
+  "key": "AgentEvalEngine",
+  "description": "Verifiable agent evaluation engine: deterministic scoring with a hash-chain audit trail, so eval results can be independently checked. Local stdio MCP, Apache-2.0, pip install agent-eval-engine.",
+  "command": "python3",
+  "args": [
+    "-m",
+    "agent_eval_engine"
+  ],
+  "homepage": "https://github.com/tanbopiao/agent-eval-engine"
+}

@@ -1,0 +1,14 @@
+{
+  "key": "Slack",
+  "command": "npx",
+  "description": "MCP Server for the Slack API, enabling Claude to interact with Slack workspaces.",
+  "args": [
+    "-y",
+    "@modelcontextprotocol/server-slack"
+  ],
+  "env": {
+    "SLACK_BOT_TOKEN": "{{botToken@string::Your slack bot token}}",
+    "SLACK_TEAM_ID": "{{teamId@string::Your slack team id}}"
+  },
+  "homepage": "https://github.com/modelcontextprotocol/servers"
+}

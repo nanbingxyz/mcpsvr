@@ -1,0 +1,11 @@
+{
+  "name": "Sequential Thinking",
+  "key": "SequentialThinking",
+  "command": "npx",
+  "description": "An MCP server tool for dynamic problem-solving with structured thinking.",
+  "args": [
+    "-y",
+    "@modelcontextprotocol/server-sequential-thinking"
+  ],
+  "homepage": "https://github.com/modelcontextprotocol/servers"
+}

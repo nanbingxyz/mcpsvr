@@ -17,6 +17,10 @@
 /.next/
 /out/
 
+# generated server catalog
+/public/servers.json
+/.servers-*.json.tmp
+
 # production
 /build
 

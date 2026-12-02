@@ -1,0 +1,19 @@
+{
+  "name": "Xquik",
+  "key": "Xquik",
+  "command": "npx",
+  "description": "Remote MCP server for X data workflows with REST API coverage, extraction tools, webhooks, and account actions.",
+  "args": [
+    "-y",
+    "mcp-remote@0.1.38",
+    "https://xquik.com/mcp",
+    "--transport",
+    "http-only",
+    "--header",
+    "Authorization:${XQUIK_AUTH_HEADER}"
+  ],
+  "env": {
+    "XQUIK_AUTH_HEADER": "Bearer {{apiKey@string::Xquik API key from https://dashboard.xquik.com/en/account}}"
+  },
+  "homepage": "https://docs.xquik.com/mcp/overview"
+}

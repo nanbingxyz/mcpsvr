@@ -1,0 +1,10 @@
+{
+  "key": "Shell",
+  "command": "npx",
+  "description": "A Node.js MCP implementation enables secure shell command execution for AI models.",
+  "args": [
+    "-y",
+    "mcp-shell"
+  ],
+  "homepage": "https://github.com/hdresearch/mcp-shell"
+}

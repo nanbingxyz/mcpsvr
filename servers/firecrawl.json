@@ -1,0 +1,14 @@
+{
+  "name": "Firecrawl",
+  "key": "FireCrawl",
+  "command": "npx",
+  "description": "A MCP server implementation that integrates with Firecrawl for web scraping capabilities.",
+  "args": [
+    "-y",
+    "firecrawl-mcp"
+  ],
+  "env": {
+    "FIRECRAWL_API_KEY": "{{apiKey@string::Get the api key from https://firecrawl.dev/}}"
+  },
+  "homepage": "https://github.com/mendableai/firecrawl-mcp-server"
+}

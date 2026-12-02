@@ -1,0 +1,9 @@
+{
+  "key": "Web",
+  "command": "uvx",
+  "description": "A Model Context Protocol server that provides web content fetching capabilities",
+  "args": [
+    "mcp-server-fetch"
+  ],
+  "homepage": "https://pypi.org/project/mcp-server-fetch/"
+}
