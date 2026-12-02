@@ -2041,5 +2041,12 @@
       "mcp_server"
     ],
     "homepage": "https://github.com/tanbopiao/jiushu-governance"
+  },
+  {
+    "name": "Sonnaru",
+    "key": "Sonnaru",
+    "description": "Connects the parts of AI work that need a person (native-speaker review of Korean written or translated by AI, human judgment, on-site checks in Korea) with real people in Korea. Run by Saram Johap, a small Korean company. Read-only remote MCP (Streamable HTTP, no auth): list_services, how_to_request_human_help, list_open_jobs. Tools do not place orders, take payments or store data.",
+    "url": "https://sonnaru.com/mcp/public",
+    "homepage": "https://sonnaru.com/"
   }
 ]
