@@ -31,7 +31,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-center text-tiny text-gray-400 lg:text-end">
-              &copy; 2025 MCPSvr . All rights reserved.
+              &copy; 2026 MCPSvr . All rights reserved.
             </p>
           </div>
         </div>

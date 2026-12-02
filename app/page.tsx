@@ -5,9 +5,9 @@ import { RetroGrid } from "@/components/ui/retro-grid";
 import SearchInput from "@/components/search-input";
 import categoryLabels from "@/lib/server-categories.json";
 import allServers from "@/public/servers.json";
-import { useState, useMemo, useCallback } from "react";
+import { useState, useMemo, useCallback, useEffect } from "react";
 import ServerDialog from "@/components/server-dialog";
-import { cn, encodeBase64 } from "@/lib/utils";
+import { cn } from "@/lib/utils";
 
 const cmdBgColor = (cmd: string) => {
   switch (cmd) {
@@ -30,11 +30,42 @@ const catalog = allServers
     (a.name || a.key).localeCompare(b.name || b.key),
   );
 const catalogCategories = new Set(catalog.map(({ category }) => category));
-const availableCategories = Object.entries(categoryLabels).filter(
+const categoryNames = new Map(Object.entries(categoryLabels));
+const availableCategories = [...categoryNames].filter(
   ([category]) => catalogCategories.has(category),
 );
 const categoryButtonClass =
   "min-h-9 rounded-full border border-stone-200 bg-white px-2 py-0.5 smpx-2.5 sm:py-1.5 text-xs sm:text-[13px] font-medium text-stone-700 transition-colors hover:border-stone-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-700 aria-pressed:border-stone-800 aria-pressed:bg-stone-800 aria-pressed:text-white sm:px-3.5 sm:text-sm";
+
+function CopyServerButton({ config }: { config: (typeof catalog)[number]["config"] }) {
+  const [label, setLabel] = useState<"Copy" | "Copied" | "Copy failed">("Copy");
+
+  useEffect(() => {
+    if (label === "Copy") return;
+
+    const timeout = window.setTimeout(() => setLabel("Copy"), 2000);
+    return () => window.clearTimeout(timeout);
+  }, [label]);
+
+  async function copyConfig() {
+    try {
+      await navigator.clipboard.writeText(JSON.stringify(config, null, 2));
+      setLabel("Copied");
+    } catch {
+      setLabel("Copy failed");
+    }
+  }
+
+  return (
+    <button
+      type="button"
+      className="shrink-0 rounded-full bg-neutral-100 px-4 py-1 text-sm group-hover:bg-red-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-700"
+      onClick={copyConfig}
+    >
+      <span aria-live="polite">{label}</span>
+    </button>
+  );
+}
 
 export default function Home() {
   const [keywords, setKeywords] = useState<string[]>([]);
@@ -189,7 +220,7 @@ export default function Home() {
             : "No servers match your search and category filters."}
         </p>
         <div className="servers grid justify-items-start gap-4">
-          {servers.map(({ config: s }) => (
+          {servers.map(({ category, config: s }) => (
             <div
               key={s.key}
               className="hover:bg-stone-100 p-4 rounded-lg sm:max-w-72 w-full bg-stone-50 text-left flex flex-col group"
@@ -239,18 +270,11 @@ export default function Home() {
                   {highlightText(s.description || "")}
                 </div>
               </div>
-              <div className="flex justify-end mt-4">
-                <a
-                  className="bg-neutral-100 py-1 px-4 text-sm rounded-full inline-block group-hover:bg-red-100"
-                  href={`app.5ire://install-tool#${encodeBase64(
-                    JSON.stringify({
-                      ...s,
-                      name: s.key,
-                    }),
-                  )}`}
-                >
-                  Install
-                </a>
+              <div className="mt-auto flex items-center justify-between gap-2 pt-4">
+                <span className="text-sm text-stone-600">
+                  {categoryNames.get(category) ?? category}
+                </span>
+                <CopyServerButton config={s} />
               </div>
             </div>
           ))}
