@@ -1,0 +1,8 @@
+{
+  "name": "HWPX Korean Forms",
+  "key": "HwpxKoreanForms",
+  "category": "productivity",
+  "description": "Work with Korean Hangul (HWP/HWPX) forms without Hancom Office. Remote MCP (Streamable HTTP): inspect_form finds fillable cells (blank, guidance text, choices, duplicate labels) and returns a values template; extract_document converts HWP/HWPX to Markdown; fill_form writes values into an HWPX form while keeping tables and fonts. inspect and extract need no key (rate limited); fill needs a free API key. Files are processed in memory and not stored. Run by Saram Johap (People Association), Korea.",
+  "url": "https://hwpx.peopleasso.com/mcp",
+  "homepage": "https://hwpx.peopleasso.com/"
+}
