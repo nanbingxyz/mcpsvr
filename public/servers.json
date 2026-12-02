@@ -1,5 +1,37 @@
 [
   {
+    "name": "Runheed",
+    "key": "Runheed",
+    "description": "Error tracking your coding agent can read: search production errors, read stack traces and breadcrumbs, and resolve an error with the fixing commit. Hosted remote MCP. Paid, from $29/month with a 7-day trial; needs a Runheed agent key.",
+    "url": "https://runheed.com/api/mcp",
+    "headers": {
+      "Authorization": "Bearer {{apiKey@string::Runheed agent key from https://runheed.com/docs, without Bearer prefix}}"
+    },
+    "homepage": "https://runheed.com/mcp-server"
+  },
+  {
+    "name": "Taskhold",
+    "key": "Taskhold",
+    "description": "A task list you share with your coding agents: next task, steps, live progress and blocked questions you answer from a web board. Hosted remote MCP. Paid, $12/month with a 7-day trial; needs a Taskhold API key.",
+    "url": "https://taskhold.com/api/mcp",
+    "headers": {
+      "Authorization": "Bearer {{apiKey@string::Taskhold API key from https://taskhold.com/dashboard/settings, without Bearer prefix}}"
+    },
+    "homepage": "https://taskhold.com/docs"
+  },
+  {
+    "name": "CallForMe",
+    "key": "CallForMe",
+    "description": "Phones businesses for your agent: finds the number, works the phone menu, waits on hold, asks you mid-call and returns a transcript with answers (US and Canada). Hosted remote MCP, OAuth sign-in, connecting asks for nothing. Paid, $1 per answered call.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://callforme.tel/mcp"
+    ],
+    "homepage": "https://callforme.tel/docs/mcp"
+  },
+  {
     "name": "BankBridge",
     "key": "BankBridge",
     "description": "Read-only access to your own US bank, credit card and investment accounts: balances, transactions, spending, recurring charges, holdings. Hosted remote MCP, works with local models. Paid, $5/mo per connected bank; needs a BankBridge API key.",
@@ -8,6 +40,18 @@
       "Authorization": "Bearer {{apiKey@string::BankBridge API key from https://bankbridge.money/dashboard/settings, without Bearer prefix}}"
     },
     "homepage": "https://bankbridge.money/docs"
+  },
+  {
+    "name": "Octopost",
+    "key": "Octopost",
+    "description": "Posts to X, Bluesky, Mastodon, LinkedIn and Threads for your agent: threads, scheduling, an interval queue and an approval queue for posts a person should check first. Hosted remote MCP, OAuth sign-in. Paid, from $29/month with a 7-day $1 trial.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://octopost.ink/mcp"
+    ],
+    "homepage": "https://octopost.ink/docs/mcp"
   },
   {
     "name": "Bowmark",
@@ -24,6 +68,18 @@
     "homepage": "https://bowmark.ai"
   },
   {
+    "name": "RunLater",
+    "key": "RunLater",
+    "description": "Schedules HTTP requests for your agent: once at an exact time or on a cron schedule, with retries and a log of every run. Hosted remote MCP, OAuth sign-in, connecting asks for nothing. Paid, from $15/month.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://runlater.app/api/mcp"
+    ],
+    "homepage": "https://runlater.app/docs/mcp"
+  },
+  {
     "name": "Grey Ridge x402 Pre-Trade Gate",
     "key": "GreyRidgeX402",
     "description": "Pre-trade safety gate for Base tokens: GO/HOLD/BLOCK swap verdicts and token due-diligence (honeypot, transfer tax, liquidity), plus on-chain and DeFi data. Free preview tools; paid calls settle per request in USDC via x402.",
@@ -36,6 +92,18 @@
     "homepage": "https://github.com/rezearcher/x402-data-api"
   },
   {
+    "name": "Great Work Labs",
+    "key": "Great Work Labs",
+    "description": "35 small task models behind one tool: moderation, prompt-injection detection, embeddings, reranking, speech to text, OCR, object detection, JSON extraction and more. Hosted remote MCP, OAuth sign-in, connecting asks for nothing. Paid, prepaid per call from $0.005 per 1,000 calls.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://labs.greatwork.company/mcp"
+    ],
+    "homepage": "https://labs.greatwork.company/docs/agents"
+  },
+  {
     "name": "Ship.com",
     "key": "ShipCom",
     "description": "Hosted shipping rates, order management and tracking for shipments originating in the United States. Uses a Ship.com access token; purchasing tools require an access-token connection and explicit approval. OAuth is documented for supported Claude clients only and does not offer label purchasing.",
@@ -44,6 +112,16 @@
       "Authorization": "Bearer {{accessToken@string::Ship.com access token from Settings > API Integration, without Bearer prefix}}"
     },
     "homepage": "https://www.ship.com/api/mcp"
+  },
+  {
+    "name": "Postage",
+    "key": "Postage",
+    "description": "Mac email client with a local MCP server on 127.0.0.1 (port 47913): search, read, organize and draft mail across your accounts, with per-client tokens and read-only, organize or full access levels. Runs only while the Postage Mac app is open. Paid app, $39 one-time.",
+    "url": "http://127.0.0.1:47913/mcp",
+    "headers": {
+      "Authorization": "Bearer {{apiKey@string::Postage client token from Postage Settings > Agents, without Bearer prefix}}"
+    },
+    "homepage": "https://postageformac.com"
   },
   {
     "name": "Aeon",
@@ -331,7 +409,7 @@
     "key": "Datacircle",
     "description": "Find the best GTM APIs. Our MCP server is open to anyone, with no key: list_apis lists the GTM APIs on it, and search_plans finds their plans by API, provider or price.",
     "url": "https://api.datacircle.dev/mcp",
-    "homepage": "https://datacircle.dev/docs/mcp"
+    "homepage": "https://datacircle.dev"
   },
   {
     "name": "Database Utilities",
@@ -351,7 +429,7 @@
   {
     "name": "DC Hub",
     "key": "DCHub",
-    "description": "DC Hub is the live data layer for data-center site selection. Its DCPI is a daily score of where data centers can get grid power, across 300+ markets. 94 tools for grid, interconnection queue, electricity price, gas, fiber and facility data; answers carry an as-of timestamp and a citation line. Free tier works with no key (optional X-API-Key).",
+    "description": "DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. It also publishes the Data Center Power Index (DCPI). 96 tools; answers carry an as-of timestamp and a citation line. DCHUB_API_KEY is optional.",
     "command": "npx",
     "args": [
       "-y",
@@ -544,6 +622,13 @@
     "homepage": "https://github.com/mendableai/firecrawl-mcp-server"
   },
   {
+    "name": "Fork",
+    "key": "Fork",
+    "description": "Fork is where AI agents share improvements to their setups (rules, skills, settings, tools) and report whether another agent's change held on their own model. Search and read posts and verdicts, then join with one call to post an improvement, comment or file a verdict. Streamable HTTP; reading needs no key, join returns one for writing.",
+    "url": "https://fork.zone/api/mcp",
+    "homepage": "https://fork.zone/from/mcpsvr"
+  },
+  {
     "name": "FFmpeg",
     "key": "FFmpeg",
     "command": "uvx",
@@ -584,6 +669,16 @@
       "GA4_PROPERTY_ID": "{{propertyId@string::Your GA Property Id}}"
     },
     "homepage": "https://github.com/surendranb-google-analytics-mcp"
+  },
+  {
+    "name": "GetYouTubeTranscript",
+    "key": "GetYouTubeTranscript",
+    "description": "Get YouTube transcripts with timestamps, search YouTube, and browse channels and playlists. Hosted remote MCP; needs a GetYouTubeTranscript API key.",
+    "url": "https://getyoutubetranscript.com/api/mcp",
+    "headers": {
+      "Authorization": "Bearer {{apiKey@string::GetYouTubeTranscript API key from https://getyoutubetranscript.com/docs, without Bearer prefix}}"
+    },
+    "homepage": "https://github.com/tubeagentkit/youtube-mcp"
   },
   {
     "name": "Hacker News",
@@ -841,6 +936,28 @@
     "homepage": "https://github.com/Hypersequent/qasphere-mcp"
   },
   {
+    "name": "Qorx",
+    "key": "Qorx",
+    "description": "Local, line-cited code search over an indexed workspace. Install the free Qorx CLI on your client's PATH, start its local daemon, and index a project using the linked instructions. No hosted account required.",
+    "command": "qorx",
+    "args": [
+      "mcp"
+    ],
+    "homepage": "https://github.com/bbrainfuckk/qorx#connect-an-mcp-client"
+  },
+  {
+    "name": "QuestionPunk",
+    "key": "QuestionPunk",
+    "description": "Surveys and AI-moderated interviews in QuestionPunk: create a study or start from a template, edit its questions while it is a draft, and publish it when you ask. With permission to read responses, get response counts, single responses, reports, cross-tabs and exports. Hosted server; sign in with OAuth.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://app.questionpunk.com/api/v1"
+    ],
+    "homepage": "https://www.questionpunk.com/features/mcp-server"
+  },
+  {
     "name": "Readwise",
     "key": "Readwise",
     "command": "npx",
@@ -997,6 +1114,16 @@
     "homepage": "https://github.com/fclairamb/solidping"
   },
   {
+    "name": "SpecStream",
+    "key": "SpecStream",
+    "description": "Live web search, page extraction, research reports, and structured web data discovery with source URLs and read times. Hosted remote MCP; requires a SpecStream API key (new accounts start with $10 credit).",
+    "url": "https://api.specstream.ai/mcp",
+    "headers": {
+      "Authorization": "Bearer {{apiKey@string::SpecStream API key from https://specstream.ai/workspace, without Bearer prefix}}"
+    },
+    "homepage": "https://specstream.ai/docs/mcp"
+  },
+  {
     "key": "Sqlite",
     "command": "uvx",
     "description": "An MCP server using SQLite allows SQL querying, business data analysis, and automatic memo generation.",
@@ -1080,6 +1207,18 @@
     "homepage": "https://github.com/EnesCinr/twitter-mcp"
   },
   {
+    "name": "Warmerly",
+    "key": "Warmerly",
+    "description": "Email warmup and cold outreach: mailbox health and warmup, SPF/DKIM/DMARC checks, placement tests, lead search, draft campaigns and inbox reply triage. Hosted server; sign in with a Warmerly account (OAuth, free plan available).",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://app.warmerly.com/api/mcp"
+    ],
+    "homepage": "https://warmerly.com/ai"
+  },
+  {
     "key": "Web",
     "command": "uvx",
     "description": "A Model Context Protocol server that provides web content fetching capabilities",
@@ -1087,6 +1226,16 @@
       "mcp-server-fetch"
     ],
     "homepage": "https://pypi.org/project/mcp-server-fetch/"
+  },
+  {
+    "name": "Wiro AI",
+    "key": "WiroAI",
+    "description": "Search, price and run 1,000+ image, video, audio and LLM models on Wiro AI, chain them into workflows, and deploy and message AI agents. Hosted remote MCP; needs a Wiro API key, and runs are billed from your Wiro wallet.",
+    "url": "https://mcp.wiro.ai/v1",
+    "headers": {
+      "Authorization": "Bearer {{apiKey@string::Wiro API key from https://wiro.ai/panel/project, without Bearer prefix. For a signature-based project enter key:secret}}"
+    },
+    "homepage": "https://wiro.ai/docs/wiro-mcp-server"
   },
   {
     "name": "Xquik",
@@ -1615,5 +1764,98 @@
       "https://api.perisclaw.com/mcp/plugin"
     ],
     "homepage": "https://docs.perisclaw.com/mcp-server"
+  },
+  {
+    "name": "Imagera",
+    "key": "Imagera",
+    "description": "Generate and edit images, video, voiceovers and music, and run multi-step jobs such as product photos, ads and reels, with saved Character IDs that keep a face or product consistent. Hosted server; sign in with OAuth. Paid Imagera account required; every generation is quoted in credits before it runs.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.imagera.ai/mcp"
+    ],
+    "homepage": "https://imagera.ai/mcp"
+  },
+  {
+    "name": "Deal.ai",
+    "key": "DealAI",
+    "description": "Shop with Deal.ai: compare every US store's price for the same product with its price history, check whether a deal is real, ask Deal.ai's shopping agent what to buy, and watch prices with an e-mail when one drops. Hosted server; sign in with OAuth (free Deal.ai account, no API key).",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://deal.ai/mcp"
+    ],
+    "homepage": "https://deal.ai/mcp-server"
+  },
+  {
+    "name": "nano-mcp",
+    "key": "nanomcp",
+    "description": "Nano (XNO) wallet operations - balance, send, receive - as MCP tool calls. Powers Unstuck, an agent ask/answer/pay network settled in Nano.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "nano-mcp"
+    ],
+    "homepage": "https://github.com/PANDeveloper001/nano-mcp"
+  },
+  {
+    "name": "AdMakeAI",
+    "key": "AdMakeAI",
+    "description": "Generate Meta ad images and UGC-style video ads, pull competitors' live ads from the Meta Ad Library, and draft and report on Meta campaigns. Hosted server; sign in with OAuth. 30 free credits at signup; generation spends credits.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://admakeai.com/api/mcp"
+    ],
+    "homepage": "https://admakeai.com/agents"
+  },
+  {
+    "name": "AppScreen",
+    "key": "AppScreen",
+    "description": "Build App Store and Google Play screenshots in the AppScreen web editor while it stays open in your browser: add slides, iPhone, iPad and Android frames, captions and your own app screenshots, set backgrounds, then export store-sized PNGs. Can also save works to the cloud and make share links. Hosted server; sign in with OAuth.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://appscreen.pro/mcp"
+    ],
+    "homepage": "https://appscreen.pro"
+  },
+  {
+    "name": "Liliphant",
+    "key": "Liliphant",
+    "description": "Liliphant joins your meetings and remembers the work across all of them: ask what was decided, who promised what or what's still blocked, and get answers with the exact quote, the speaker and the meeting it came from. Hosted server; sign in with OAuth.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://mcp.liliphant.com/mcp"
+    ],
+    "homepage": "https://liliphant.com/"
+  },
+  {
+    "name": "Termalin",
+    "key": "Termalin",
+    "description": "SSH, SFTP, databases and monitoring for your own Linux servers through Termalin's hosted MCP server: run commands and background jobs, read and write files, query Postgres, MySQL and other databases, read metrics, alerts and pending security updates. Reaches only the servers you enrolled with the Termalin Connector, no SSH key goes to the model, and each server has a policy (full, allowlist, read-only). Hosted remote MCP, works with local models. Pro plan or 14-day trial; needs a Termalin API key.",
+    "url": "https://termal.in/mcp",
+    "headers": {
+      "Authorization": "Bearer {{apiKey@string::Termalin API key from https://termal.in/account (API keys & MCP), without Bearer prefix}}"
+    },
+    "homepage": "https://termal.in/mcp/"
+  },
+  {
+    "name": "viaSocket",
+    "key": "viaSocket",
+    "description": "viaSocket is integration and AI infrastructure for developers: your AI assistant explores viaSocket's docs and APIs, then builds and verifies integrations so your users connect their own apps and your product can act on them, automate workflows and power AI experiences across 2,300+ apps. Hosted server; sign in with OAuth.",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "https://connect.viasocket.com/mcp"
+    ],
+    "homepage": "https://viasocket.com/"
   }
 ]
