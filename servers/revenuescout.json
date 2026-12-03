@@ -1,0 +1,11 @@
+{
+  "name": "Revenue Scout",
+  "key": "RevenueScout",
+  "category": "marketing-and-sales",
+  "description": "Review sales leads from public social posts, read the original conversation, and prepare reply drafts for a person to review and post. Hosted Streamable HTTP MCP. A scoped Revenue Scout API key is required for this setup.",
+  "url": "https://revenuescout.ai/api/mcp",
+  "headers": {
+    "Authorization": "Bearer {{apiKey@string::Scoped Revenue Scout API key from Settings API & MCP, without Bearer prefix}}"
+  },
+  "homepage": "https://revenuescout.ai/product/agents"
+}
