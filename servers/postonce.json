@@ -1,0 +1,15 @@
+{
+  "name": "PostOnce",
+  "key": "PostOnce",
+  "category": "marketing-and-sales",
+  "description": "Crosspost and autopost for your agent: one request publishes native posts to Instagram, TikTok, YouTube, LinkedIn, X, Facebook, Threads, Bluesky and Pinterest (plus Farcaster, Nostr and Telegram), and autopost workflows repost every new video from one account to the others.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@postonce/mcp"
+  ],
+  "env": {
+    "POSTONCE_API_KEY": "{{apiKey@string::Your PostOnce API key (postonce.to/dashboard/preferences?tab=api-keys)}}"
+  },
+  "homepage": "https://postonce.to/integrations/mcp"
+}
