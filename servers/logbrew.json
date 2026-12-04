@@ -1,0 +1,8 @@
+{
+  "name": "LogBrew",
+  "key": "LogBrew",
+  "category": "cloud-and-devops",
+  "description": "Error monitoring, logs, traces, and product analytics for your apps. Ask your AI agent what broke in production. It reads the issues, stack traces, logs, and traces in LogBrew and helps you fix the bug. Hosted Streamable HTTP MCP, sign in with OAuth. Generous free tier, no card needed.",
+  "url": "https://logbrew.co/mcp",
+  "homepage": "https://docs.logbrew.co/guides/mcp"
+}
