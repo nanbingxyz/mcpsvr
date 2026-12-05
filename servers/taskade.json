@@ -1,0 +1,15 @@
+{
+  "name": "Taskade",
+  "key": "Taskade",
+  "category": "productivity",
+  "description": "Read and update Taskade projects, tasks, AI agents and automations. Official server from Taskade. Uses a personal access token. The workspace tools need a paid Taskade plan.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@taskade/mcp-server"
+  ],
+  "env": {
+    "TASKADE_API_KEY": "{{apiKey@string::Personal access token from https://www.taskade.com/settings/api}}"
+  },
+  "homepage": "https://www.taskade.com/docs/mcp"
+}
