@@ -1,0 +1,8 @@
+{
+  "name": "Eventtia",
+  "key": "Eventtia",
+  "category": "productivity",
+  "description": "Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. Official hosted Streamable HTTP MCP with 51 tools; sign in with OAuth 2.1 (dynamic client registration). Requires an Eventtia account.",
+  "url": "https://connect-mcp.eventtia.com/mcp",
+  "homepage": "https://www.eventtia.com/mcp-server/"
+}
