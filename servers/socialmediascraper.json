@@ -1,0 +1,20 @@
+{
+  "name": "SocialMediaScraper",
+  "key": "SocialMediaScraper",
+  "category": "developer-tools",
+  "description": "Local MIT stdio planner for public social-data API requests: search operations, inspect inputs and preview an unsent request. Paid execution is disabled in this profile (false/0, no key). Live retrieval needs your own prepaid API key and separate operator approval; process estimates are not a billing cap. Bundled operation metadata is dated. See the homepage for documentation and pricing.",
+  "command": "npm",
+  "args": [
+    "exec",
+    "--yes",
+    "--package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz",
+    "--",
+    "socialmediascraper-mcp"
+  ],
+  "env": {
+    "SOCIALMEDIASCRAPER_API_KEY": "",
+    "SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS": "false",
+    "SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD": "0"
+  },
+  "homepage": "https://socialmediascraper.org/"
+}
