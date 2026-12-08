@@ -1,0 +1,13 @@
+{
+  "name": "Graviola",
+  "key": "Graviola",
+  "category": "jobs-and-recruiting",
+  "description": "Search professional profiles for recruiting and B2B sales, review experience and education, and organize candidates or prospects. Hosted Streamable HTTP MCP with OAuth sign-in via mcp-remote; available data and actions depend on workspace permissions and plan.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://mcp.graviola.dev/api/mcp"
+  ],
+  "homepage": "https://graviola.dev/docs/connect-your-ai"
+}
