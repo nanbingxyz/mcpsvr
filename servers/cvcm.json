@@ -1,0 +1,13 @@
+{
+  "name": "cv.cm",
+  "key": "CvCm",
+  "category": "knowledge-and-documents",
+  "description": "Search cv.cm's free browser tools, personality tests, tutorials and reference pages, and read its sourced rankings and datasets. Hosted server; no API key or sign-in.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://cv.cm/mcp"
+  ],
+  "homepage": "https://cv.cm/en/api/"
+}
