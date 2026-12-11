@@ -1,0 +1,12 @@
+{
+  "name": "cocomem",
+  "key": "cocomem",
+  "category": "ai-and-agents",
+  "description": "Local full-text search over the session logs that Claude Code, Codex, Gemini CLI, opencode and Cursor already write to disk: one SQLite FTS5 index on your machine, nothing uploaded, no model or API key. Six read-only tools: search, read, sessions, query, describe and brief. Run cocomem init once first (uv tool install cocomem). macOS and Linux.",
+  "command": "uvx",
+  "args": [
+    "cocomem",
+    "mcp"
+  ],
+  "homepage": "https://github.com/cocoindex-io/cocomem"
+}
