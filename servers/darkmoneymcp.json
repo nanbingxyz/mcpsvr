@@ -1,0 +1,12 @@
+{
+  "name": "dark-money-mcp",
+  "key": "DarkMoneyMCP",
+  "category": "commerce-and-logistics",
+  "description": "MCP server for Dark Money (https://darkmoney.strangefawkes.com), a free cashback portal. List cashback programs and categories, get a program's details, search programs, generate cashback links, and track stores. Tools: list_programs, list_categories, get_program, search_programs, generate_cashback_link, track_store.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "dark-money-mcp"
+  ],
+  "homepage": "https://github.com/jamesdamonstone/dark-money-mcp"
+}
