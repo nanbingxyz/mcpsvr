@@ -1,0 +1,11 @@
+{
+  "name": "LinkDigest",
+  "key": "LinkDigest",
+  "category": "web-search",
+  "description": "Read Xiaohongshu (RedNote), Douyin, Bilibili, Kuaishou, Weibo, WeChat article, Toutiao, TikTok and YouTube links as text: video transcript with times, on-screen text, the text inside every image, caption, counts and top comments where the page shows them. Also finds posts on a topic (Xiaohongshu, Douyin, Bilibili, Kuaishou and more). Hosted remote MCP (Streamable HTTP); needs a LinkDigest API key: 5 free credits on sign-up, an image post costs 1 credit, a video 1 credit per minute, a link already in the cache is free.",
+  "url": "https://linkdigest.dev/mcp",
+  "headers": {
+    "Authorization": "Bearer {{apiKey@string::LinkDigest API key from https://linkdigest.dev/app/keys?ref=5ire, without Bearer prefix}}"
+  },
+  "homepage": "https://linkdigest.dev/ai-agent?ref=5ire"
+}
