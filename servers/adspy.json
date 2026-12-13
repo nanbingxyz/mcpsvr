@@ -1,0 +1,13 @@
+{
+  "name": "Adspy",
+  "key": "Adspy",
+  "category": "marketing-and-sales",
+  "description": "Research brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from your assistant, with counts and dates. Hosted server; sign in with OAuth. Paid plans from $19 a month with a 3-day trial (card required).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://www.adspy.sh/mcp"
+  ],
+  "homepage": "https://www.adspy.sh/connect"
+}
