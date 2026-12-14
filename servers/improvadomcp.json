@@ -1,0 +1,8 @@
+{
+  "name": "Improvado MCP",
+  "key": "ImprovadoMCP",
+  "category": "marketing-and-sales",
+  "description": "Query connected advertising, analytics, and CRM data from an MCP client. Hosted Streamable HTTP with OAuth. Available data and actions depend on the connected accounts and workspace permissions.",
+  "url": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/",
+  "homepage": "https://improvado.io/docs-section-topic/improvado-mcp"
+}
