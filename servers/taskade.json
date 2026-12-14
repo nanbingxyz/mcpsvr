@@ -2,7 +2,7 @@
   "name": "Taskade",
   "key": "Taskade",
   "category": "productivity",
-  "description": "Read and update Taskade projects, tasks, AI agents and automations. Official server from Taskade. Uses a personal access token. The workspace tools need a paid Taskade plan.",
+  "description": "Read and update Taskade projects, tasks, AI agents and automations. Official server from Taskade. Uses a personal access token. Works on every Taskade plan, Free included.",
   "command": "npx",
   "args": [
     "-y",
