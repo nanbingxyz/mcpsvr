@@ -1,0 +1,13 @@
+{
+  "name": "Health Vietnam",
+  "key": "Health Vietnam",
+  "category": "science-and-health",
+  "description": "Zero-auth remote Streamable HTTP MCP server providing 5 read-only tools for multilingual medical reference search (8 live editions, 15 repo locales), a 2-level medical knowledge graph, and 13 clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, blood pressure).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://healthvietnam.com/mcp"
+  ],
+  "homepage": "https://healthvietnam.com/en/ai-agent"
+}
