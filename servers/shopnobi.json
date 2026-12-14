@@ -1,0 +1,9 @@
+{
+  "name": "Shop Nobi",
+  "key": "ShopNobi",
+  "category": "commerce-and-logistics",
+  "description": "Find and compare products from US retailers by price and features. Shop Nobi's hosted connector supports product search, price checks and product comparisons.",
+  "command": "npx",
+  "args": ["-y", "mcp-remote", "https://api.nobi.ai/v1/shop/mcp"],
+  "homepage": "https://nobi.ai/g/dcrbm"
+}
