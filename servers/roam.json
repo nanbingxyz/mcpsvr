@@ -2,7 +2,7 @@
   "name": "Roam Virtual Office",
   "key": "Roam",
   "category": "communication",
-  "description": "Roam is a virtual office for teams. Find meetings and chat conversations, read Magic Minutes summaries and transcripts, pull out decisions and action items, post a message, create a calendar event, or create and update a meeting link. Hosted server; connect with a Roam personal access token.",
+  "description": "Roam is a virtual office for teams. Find meetings and chat conversations, read Magic Minutes meeting summaries and transcripts, pull out decisions and action items, post a message, create a calendar event, or create and update a meeting link. Hosted server; connect with a Roam personal access token.",
   "command": "npx",
   "args": [
     "-y",
