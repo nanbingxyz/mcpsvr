@@ -1,0 +1,13 @@
+{
+  "name": "Ekamula",
+  "key": "Ekamula",
+  "category": "ai-and-agents",
+  "description": "Long-term memory for your AI: saves what matters as you work and recalls it in later chats. Hosted server; sign in with OAuth.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://mcp.ekamula.com/mcp"
+  ],
+  "homepage": "https://ekamula.com/"
+}
