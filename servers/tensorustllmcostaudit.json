@@ -1,0 +1,13 @@
+{
+  "name": "Tensorust LLM Cost Audit",
+  "key": "TensorustLLMCostAudit",
+  "category": "ai-and-agents",
+  "description": "Audit an OpenAI, Anthropic or Gemini usage or billing export for monthly AI spend and savings, and estimate a workload's monthly cost on any model, free with no key. Spend overview by team, project and key, savings plan, anomaly alerts and budget caps with an AI Spend plan (OAuth sign-in).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://spend.tensorust.com/mcp"
+  ],
+  "homepage": "https://spend.tensorust.com/docs"
+}

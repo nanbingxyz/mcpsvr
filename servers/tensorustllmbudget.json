@@ -1,0 +1,13 @@
+{
+  "name": "Tensorust LLM Budget",
+  "key": "TensorustLLMBudget",
+  "category": "ai-and-agents",
+  "description": "Spend caps for AI agents: turn a monthly LLM budget into per-day and per-user caps for free with no key, then check, lease and settle budget before each model call, record spend and forecast month-end with a Tensorust plan (OAuth sign-in).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://budget.tensorust.com/api/budget/mcp"
+  ],
+  "homepage": "https://budget.tensorust.com"
+}
