@@ -1,0 +1,13 @@
+{
+  "name": "Stlify",
+  "key": "Stlify",
+  "category": "media-and-design",
+  "description": "Make a 3D model from one photo or a sentence and download STL, OBJ or GLB files for 3D printing or game engines. Official hosted server; sign in with your Stlify account (OAuth). The price is shown before each model starts; models from $1.99 in paid credits.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://stlify.ai/api/mcp"
+  ],
+  "homepage": "https://stlify.ai/3d-printing-mcp"
+}
