@@ -1,0 +1,13 @@
+{
+  "name": "Korean Romanize",
+  "key": "KoreanRomanize",
+  "category": "utilities",
+  "description": "Converts Korean Hangul text (addresses, place names, menus, signage) to the official Revised Romanization of Korean (2000). Hosted Streamable HTTP server with one tool, romanize; no API key on the free path.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://korean-romanize.pages.dev/mcp"
+  ],
+  "homepage": "https://korean-romanize.pages.dev/home"
+}
