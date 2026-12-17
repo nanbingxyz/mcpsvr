@@ -1,12 +1,12 @@
 {
-  "name": "Zerolab Email",
+  "name": "MCP Email Server",
   "key": "ZerolabEmail",
   "category": "communication",
   "command": "uvx",
-  "description": "MCP Server for Email fetching and sending. Use uvx mcp-email-server ui to get started",
+  "description": "Read, search, organize, and send email across multiple IMAP/SMTP accounts, with attachments, drafts, threaded replies, and per-account permissions. Configure accounts locally with `uvx mcp-email-server@latest ui`.",
   "args": [
     "mcp-email-server@latest",
     "stdio"
   ],
-  "homepage": "https://github.com/ai-zerolab/mcp-email-server"
+  "homepage": "https://github.com/Wh1isper/mcp-email-server"
 }
