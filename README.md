@@ -110,7 +110,7 @@ The generator sorts the published array alphabetically by `key`, ignoring case. 
 ```
 
 ### Field Guidelines
-- `key` is case-insensitively unique and starts with an ASCII letter. Use letters and digits for new entries.
+- `key` is case-insensitively unique and starts with an ASCII letter or digit. Single spaces or hyphens may separate groups of letters and digits.
 - `category` is required. Use exactly one lowercase English value from the table below, as a JSON string.
 - `name` is optional and falls back to `key` when omitted
 - `env` and `homepage` are optional but strongly recommended

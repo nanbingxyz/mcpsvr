@@ -18,8 +18,8 @@ for (const entry of readdirSync(source, { withFileTypes: true })) {
     throw new Error(`servers/${filename}: invalid JSON`, { cause: error });
   }
 
-  if (typeof server?.key !== "string" || !/^[a-z][a-z0-9]*(?:[ -][a-z0-9]+)*$/i.test(server.key)) {
-    throw new Error(`servers/${filename}: expected a key starting with a letter, with letters, digits, or single spaces or hyphens as separators`);
+  if (typeof server?.key !== "string" || !/^[a-z0-9]+(?:[ -][a-z0-9]+)*$/i.test(server.key)) {
+    throw new Error(`servers/${filename}: expected a key made of ASCII letters or digits, with single spaces or hyphens as separators`);
   }
 
   if (!categories.includes(server.category)) {
