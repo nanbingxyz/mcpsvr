@@ -1,0 +1,13 @@
+{
+  "name": "Tensorust Sanctions Screening",
+  "key": "TensorustSanctionsScreening",
+  "category": "legal-and-compliance",
+  "description": "Screen company and person names against sanctions and restricted-party lists: OFAC SDN, UN, EU, UK, Canada, Australia, DoD 1260H, FAR Section 889, FCC Covered List and UFLPA. Free check of one company name against the US lists with no key; batch screening, KYB checks on owners and officers, 50% ownership exposure, point-in-time history and watchlist alerts with a Tensorust plan (OAuth sign-in).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://feed.tensorust.com/mcp"
+  ],
+  "homepage": "https://tensorust.com/restricted-parties"
+}

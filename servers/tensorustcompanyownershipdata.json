@@ -1,0 +1,13 @@
+{
+  "name": "Tensorust Company Ownership Data",
+  "key": "TensorustCompanyOwnershipData",
+  "category": "data-and-analytics",
+  "description": "Who owns a US company, home or aircraft: parent companies and control groups, owner of record for a street address, aircraft owner by N-number, private credit loan marks and federal contractor exposure. Free previews with no key; full results with a Tensorust key (OAuth sign-in).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://shop.tensorust.com/api/connector"
+  ],
+  "homepage": "https://shop.tensorust.com/mcp"
+}
