@@ -1,0 +1,13 @@
+{
+  "name": "Relay MCP",
+  "key": "RelayMCP",
+  "category": "knowledge-and-documents",
+  "description": "Obsidian MCP server for Claude and ChatGPT. Read and edit notes in selected Relay Cloud folders.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://mcp.relay.md/mcp"
+  ],
+  "homepage": "https://relay.md/mcp"
+}
