@@ -1,0 +1,11 @@
+{
+  "name": "Publora",
+  "key": "Publora",
+  "category": "marketing-and-sales",
+  "description": "Schedule and publish social media posts from your agent: LinkedIn, X, Instagram, TikTok, YouTube, Threads, Bluesky, Facebook, Mastodon and Telegram, with drafts, media uploads and post analytics. Hosted remote server; sign in with OAuth or a Publora API key.",
+  "url": "https://mcp.publora.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {{apiKey@string::Your Publora API key (starts with sk_) from the API page in the Publora dashboard, without the Bearer prefix; leave empty to sign in with OAuth instead}}"
+  },
+  "homepage": "https://docs.publora.com/mcp/client-setup"
+}
