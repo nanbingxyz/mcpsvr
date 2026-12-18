@@ -1,0 +1,15 @@
+{
+  "name": "MakersMCP",
+  "key": "MakersMCP",
+  "category": "media-and-design",
+  "description": "Open source kits that run on your own machine, with no account or key: easybrandkit, easyfontkit, easyscreenshotkit, launch-film, reframekit, easycaptionkit, musicfit and voiceoverfit make brand kits, fonts with their licenses, screenshots, demo videos, launch films, videos reframed for each place, burned captions, fitted music and fitted voiceovers. Needs Node 22+, Chrome, Chromium, Edge or Brave, and ffmpeg.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "makersmcp@0.2.8"
+  ],
+  "env": {
+    "MAKERSMCP_OUT": "~/makersmcp"
+  },
+  "homepage": "https://makersmcp.com"
+}

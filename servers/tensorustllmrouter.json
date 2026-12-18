@@ -1,0 +1,13 @@
+{
+  "name": "Tensorust LLM Router",
+  "key": "TensorustLLMRouter",
+  "category": "ai-and-agents",
+  "description": "Pick the cheapest LLM that keeps answer quality for each request, check an answer for hallucinated numbers, names and claims against its source, and report measured savings. Free demo mode with no key (rate limited); production use with a Tensorust key (OAuth sign-in).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://router.tensorust.com/api/mcp"
+  ],
+  "homepage": "https://router.tensorust.com"
+}

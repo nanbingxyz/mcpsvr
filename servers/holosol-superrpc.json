@@ -1,0 +1,13 @@
+{
+  "name": "Holosol SuperRPC",
+  "key": "HolosolSuperRPC",
+  "category": "blockchain",
+  "description": "14-chain blockchain JSON-RPC gateway (Solana plus 13 EVM networks) with live dynamic pricing quotes, bridge quotes, on-chain Token-2022 metadata reads, and free RPC probes. Keyless free discovery and probe tools; paid RPC calls settle per request in USDC via x402 v2 or prepaid session token.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://holosol.xyz/mcp"
+  ],
+  "homepage": "https://github.com/staccDOTsol/holosol-iaas"
+}

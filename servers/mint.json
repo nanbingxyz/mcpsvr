@@ -1,0 +1,13 @@
+{
+  "name": "Mint",
+  "key": "Mint",
+  "category": "media-and-design",
+  "description": "Generate and revise 3D models, worlds and PBR materials from text or reference images, then download the GLB assets. Official hosted server; sign in with your Mint account (OAuth). Generation uses paid Mint Credits.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://mcp.mint.gg/mcp"
+  ],
+  "homepage": "https://docs.mint.gg/integrations/mcp"
+}

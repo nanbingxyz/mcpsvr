@@ -1,0 +1,13 @@
+{
+  "name": "Wiro Agent Connectors",
+  "key": "WiroAgentConnectors",
+  "category": "marketing-and-sales",
+  "description": "MCP connectors for 45 services with no official MCP server, such as Google Ads, Meta Ads, GA4, Mailchimp, Shopify, YouTube and TikTok. Runs one connector locally with your own credentials, read from <VENDOR>_<CREDENTIAL> environment variables.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@wiro-ai/wiro-agent-connectors",
+    "{{connector@string::connector name, for example google-ads, mailchimp or shopify; npx -y @wiro-ai/wiro-agent-connectors --list prints all 45 with the environment variables each one reads}}"
+  ],
+  "homepage": "https://github.com/wiroai/Wiro-Agent-Connectors"
+}

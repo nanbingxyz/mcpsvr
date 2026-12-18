@@ -1,0 +1,13 @@
+{
+  "name": "Peeve",
+  "key": "Peeve",
+  "category": "communication",
+  "description": "Work in Peeve, the AI customer support agent, from your assistant: answer and resolve hand-offs, look up customer history, work leads, check connectors and manage your team. Hosted server; sign in with your Peeve account over OAuth, no keys.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://mcp.peeve.ai/mcp"
+  ],
+  "homepage": "https://docs.peeve.ai/mcp/overview"
+}

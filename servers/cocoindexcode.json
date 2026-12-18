@@ -1,0 +1,17 @@
+{
+  "name": "CocoIndex Code",
+  "key": "CocoIndexCode",
+  "category": "developer-tools",
+  "description": "AST-based semantic code search over a local repository for coding agents: tree-sitter chunks, embeddings in a local sqlite-vec index from a local model (no API key) or a cloud provider through LiteLLM, incremental re-indexing. One tool, search. The full extra adds about 1 GB for the local model; the first start downloads it and indexes the repository.",
+  "command": "uvx",
+  "args": [
+    "--with",
+    "cocoindex-code[full]",
+    "cocoindex-code",
+    "serve"
+  ],
+  "env": {
+    "COCOINDEX_CODE_ROOT_PATH": "{{repoPath@string::Absolute path of the repository to index}}"
+  },
+  "homepage": "https://github.com/cocoindex-io/cocoindex-code"
+}

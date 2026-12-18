@@ -1,0 +1,13 @@
+{
+  "name": "Rush",
+  "key": "Rush",
+  "category": "developer-tools",
+  "description": "Hand a task to an agent you define on Rush and get back a pull request with checks, a report, files or an answer, with the record and cost of every run. Start runs, wait on them, send follow-ups and stop them. Official hosted server; sign in with your Rush account (OAuth).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://api.phoenix.so/mcp"
+  ],
+  "homepage": "https://getrush.ai/docs/concepts/mcp-server/"
+}

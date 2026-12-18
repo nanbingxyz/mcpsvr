@@ -1,0 +1,13 @@
+{
+  "name": "Tensorust Drone Airspace and TFR Check",
+  "key": "TensorustDroneAirspaceTFR",
+  "category": "maps-and-travel",
+  "description": "Can my drone fly here: live FAA Temporary Flight Restrictions at a point and drone Remote ID serial lookup to make and model, free with no key. Airspace checks, Remote ID track fusion with spoof detection and MISB ST 0601 KLV conformance and repair with a Tensorust plan (OAuth sign-in).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://uas.tensorust.com/api/mcp"
+  ],
+  "homepage": "https://uas.tensorust.com"
+}

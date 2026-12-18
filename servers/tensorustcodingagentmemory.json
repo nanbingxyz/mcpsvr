@@ -1,0 +1,13 @@
+{
+  "name": "Tensorust Coding Agent Memory",
+  "key": "TensorustCodingAgentMemory",
+  "category": "ai-and-agents",
+  "description": "Shared memory for a team's AI coding agents: before running a command, see what happened when teammates' agents ran it, which builds keep failing and which fixes were verified. Free command check with secret redaction and nothing stored, no key; team memory with a Tensorust plan (OAuth sign-in).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://scout.tensorust.com/api/scout/mcp"
+  ],
+  "homepage": "https://scout.tensorust.com"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Floo",
+  "key": "Floo",
+  "category": "cloud-and-devops",
+  "description": "Build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP. Hosted remote server; sign in with OAuth or a Floo API key.",
+  "url": "https://api.getfloo.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {{flooKey@string::Your Floo API key (FLOO_KEY) from getfloo.com, without the Bearer <redacted>; leave empty to sign in with OAuth instead}}"
+  },
+  "homepage": "https://getfloo.com/docs/guides/mcp"
+}

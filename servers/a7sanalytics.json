@@ -1,0 +1,13 @@
+{
+  "name": "A7s Analytics (A7s.ai)",
+  "key": "A7sAnalytics",
+  "category": "data-and-analytics",
+  "description": "Query website and AI traffic analytics, AI crawler visits, Google Search Console SEO/GEO insights, Cloudflare edge metrics, conversion funnels, and payment revenue attribution (Stripe, Creem, Waffo, Dodo Payments on Indie/Pro) for your A7s.ai workspaces. Official hosted remote MCP server (Streamable HTTP); sign in via OAuth 2.1 with PKCE (API key auth also supported). Free tier includes 5 sites, 100K human page views/month, and 100 MCP/API queries/month.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://a7s.ai/mcp"
+  ],
+  "homepage": "https://a7s.ai/docs/mcp"
+}

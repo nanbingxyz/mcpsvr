@@ -1,0 +1,13 @@
+{
+  "name": "Embarko",
+  "key": "Embarko",
+  "category": "cloud-and-devops",
+  "description": "A shared workspace to publish, use and improve anything built with AI. Hosted server; sign in with OAuth.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://mcp.embarko.ai/mcp"
+  ],
+  "homepage": "https://embarko.ai"
+}

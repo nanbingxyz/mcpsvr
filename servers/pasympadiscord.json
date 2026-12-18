@@ -1,0 +1,15 @@
+{
+  "name": "Discord (PaSympa)",
+  "key": "PasympaDiscord",
+  "category": "communication",
+  "description": "Read and send messages, moderate members, and manage roles, channels, permissions, forums, webhooks and scheduled events in your Discord servers through your own bot. 108 tools. Needs Node.js 22+ and a Discord bot token.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@pasympa/discord-mcp"
+  ],
+  "env": {
+    "DISCORD_TOKEN": "{{botToken@string::Your Discord bot token, from the Bot page of the Discord Developer Portal}}"
+  },
+  "homepage": "https://pasympa.github.io/discord-mcp/"
+}

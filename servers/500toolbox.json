@@ -1,0 +1,15 @@
+{
+  "name": "500Toolbox MCP",
+  "key": "500Toolbox",
+  "category": "utilities",
+  "command": "npx",
+  "description": "30 hosted tools for PDF and Office conversion, image editing, screenshots, DNS and SSL checks, hashing and QR codes. API key required, with a free monthly credit tier.",
+  "args": [
+    "-y",
+    "@500toolbox/mcp"
+  ],
+  "env": {
+    "TOOLBOX_API_KEY": "{{apiKey@string::Get the api key from https://www.500toolbox.com/api/mcp}}"
+  },
+  "homepage": "https://www.500toolbox.com/api/mcp"
+}

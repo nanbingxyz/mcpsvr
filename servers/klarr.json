@@ -1,0 +1,13 @@
+{
+  "name": "Klarr",
+  "key": "Klarr",
+  "category": "productivity",
+  "description": "Manage an independent restaurant from an AI assistant: bookings, customers, menus, opening hours and review replies. Hosted remote server (Streamable HTTP); sign in with a Klarr account through OAuth, no API key. The AI prepares and carries out most of the work; the restaurant owner stays in control.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://www.klarr.net/mcp"
+  ],
+  "homepage": "https://www.klarr.net/aide/en/connecteur-ia"
+}

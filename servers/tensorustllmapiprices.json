@@ -1,0 +1,13 @@
+{
+  "name": "Tensorust LLM API Prices",
+  "key": "TensorustLLMAPIPrices",
+  "category": "ai-and-agents",
+  "description": "Current LLM API prices per 1M tokens (input, output, cache, batch), the same model compared across every provider that sells it, and token cost estimates, free with no key. Price change feed, price history, exact usage billing and a cheapest-model-mix optimizer with a Pro plan (OAuth sign-in).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://prices.tensorust.com/mcp"
+  ],
+  "homepage": "https://prices.tensorust.com"
+}

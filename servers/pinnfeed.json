@@ -1,0 +1,11 @@
+{
+  "name": "PinnFeed",
+  "key": "PinnFeed",
+  "category": "sports-and-entertainment",
+  "description": "Pinnacle sports odds, prematch and live, for AI agents: decimal and American prices with the no-vig fair price and margin on every outcome, event search, recent price drops and closing odds. Hosted Streamable HTTP MCP with a PinnFeed API key. Free plan with data 30 seconds late, no card. Read-only, 18+.",
+  "url": "https://pinnfeed.io/mcp",
+  "headers": {
+    "Authorization": "Bearer {{apiKey@string::PinnFeed API key from your dashboard, without Bearer prefix}}"
+  },
+  "homepage": "https://pinnfeed.io/docs/mcp"
+}

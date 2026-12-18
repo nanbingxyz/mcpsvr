@@ -1,0 +1,13 @@
+{
+  "name": "Leadsets",
+  "key": "Leadsets",
+  "category": "marketing-and-sales",
+  "description": "Unlimited B2B Contact Data for AI Agents, Starting from $29/mo. Search people and companies, enrich contacts, verify work emails and scrape company and careers pages. Eight tools: search_people, search_companies, enrich_person, enrich_company, verify_email, scrape_company, scrape_jobs, get_usage. Official hosted server; sign in with your Leadsets account (OAuth). Sign up free at https://www.leadsets.ai/signup: 1,000 free enrichments plus 100 free search records, no card.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://mcp.leadsets.ai"
+  ],
+  "homepage": "https://www.leadsets.ai/docs/mcp"
+}
