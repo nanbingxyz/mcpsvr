@@ -1,0 +1,13 @@
+{
+  "name": "Magic Hour",
+  "key": "MagicHour",
+  "category": "media-and-design",
+  "description": "Generate and edit AI video, images, and audio from your assistant: text-to-video, image-to-video, lip sync, face swap, AI image generation and editing, voice generation, and async project polling. Hosted Streamable HTTP server; sign in with OAuth 2.1 or a Magic Hour API key. Includes free signup credits; generations spend credits.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://mcp.magichour.ai/"
+  ],
+  "homepage": "https://magichour.ai/mcp"
+}
