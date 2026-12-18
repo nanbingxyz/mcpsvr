@@ -1,0 +1,13 @@
+{
+  "name": "CalculatorLib",
+  "key": "CalculatorLib",
+  "category": "utilities",
+  "description": "Search and run 8,000+ calculators (finance, tax and payroll, health, math, statistics, dates), convert units across 67 categories and solve math step by step. Results include the inputs used, the formula with your values and a link to the calculation. Official hosted server (Streamable HTTP); read-only tools, no account needed (OAuth or API token optional).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://calculatorlib.com/mcp"
+  ],
+  "homepage": "https://calculatorlib.com/mcp/docs"
+}
