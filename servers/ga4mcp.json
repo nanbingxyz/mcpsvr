@@ -12,5 +12,5 @@
     "GOOGLE_APPLICATION_CREDENTIALS": "{{appCredentials@string::get credentials from GCP}}",
     "GA4_PROPERTY_ID": "{{propertyId@string::Your GA Property Id}}"
   },
-  "homepage": "https://github.com/surendranb-google-analytics-mcp"
+  "homepage": "https://github.com/surendranb/google-analytics-mcp"
 }
