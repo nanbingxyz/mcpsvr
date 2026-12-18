@@ -1,0 +1,11 @@
+{
+  "name": "Lodol",
+  "key": "Lodol",
+  "category": "productivity",
+  "description": "Build, run and fix workflows that keep running across your apps: search Lodol's apps and actions, build and validate a workflow, run it and follow each run, retry a failed run, and answer approvals. Official hosted server from Lodol; sign in with OAuth or a Lodol API key. Works on Lodol's Free plan.",
+  "url": "https://mcp.lodol.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {{apiKey@string::Your Lodol API key (starts with sk_live_) from API Keys in Lodol's sidebar, without the Bearer prefix; leave empty to sign in with OAuth instead}}"
+  },
+  "homepage": "https://docs.lodol.com/docs/build-with-ai"
+}
