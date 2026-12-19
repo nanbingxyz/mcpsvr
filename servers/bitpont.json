@@ -1,0 +1,8 @@
+{
+  "name": "Bitpont",
+  "key": "Bitpont",
+  "category": "blockchain",
+  "description": "Look up swap pairs and token addresses across networks, inspect bridge routes and open the matching markets on Bitpont. Public lookups need no API key or wallet. Review tool permissions before other actions.",
+  "url": "https://www.bitpont.com/api/v1/mcp",
+  "homepage": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/"
+}
