@@ -1,0 +1,15 @@
+{
+  "name": "UniRate",
+  "key": "UniRate",
+  "category": "finance",
+  "description": "Currency exchange rates for your assistant: latest rate for a currency pair, convert an amount, list supported currencies, and historical rates (Pro plan), from the UniRate API. Needs a UniRate API key; the free tier covers latest rates and conversion.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@unirate/mcp"
+  ],
+  "env": {
+    "UNIRATE_API_KEY": "{{unirateKey@string::get a free key at https://unirateapi.com }}"
+  },
+  "homepage": "https://unirateapi.com"
+}
