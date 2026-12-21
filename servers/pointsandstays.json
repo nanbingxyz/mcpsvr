@@ -1,0 +1,13 @@
+{
+  "name": "Points & Stays",
+  "key": "PointsAndStays",
+  "category": "maps-and-travel",
+  "description": "Read-only travel fine-print MCP server (v1.1.0, zero auth) backed by daily-verified CC BY 4.0 datasets: live credit card points transfer bonuses, Dec 31 expiring credit deadlines, hotel award resort-fee waivers, US airline baggage and DOT refund rules, Mexico/Caribbean tourist taxes, and Q1 2027 all-inclusive true-cost calculations.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://pointsandstays-mcp.team-f86.workers.dev/mcp"
+  ],
+  "homepage": "https://pointsandstays.com/data/"
+}
