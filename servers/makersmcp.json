@@ -6,7 +6,7 @@
   "command": "npx",
   "args": [
     "-y",
-    "makersmcp@0.2.8"
+    "makersmcp@0.2.9"
   ],
   "env": {
     "MAKERSMCP_OUT": "~/makersmcp"
