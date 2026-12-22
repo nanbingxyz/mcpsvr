@@ -1,0 +1,13 @@
+{
+  "name": "Claude-Mem",
+  "key": "Claude-Mem",
+  "category": "ai-and-agents",
+  "description": "Persistent local memory for AI coding agents and MCP clients. Captures session observations into a local SQLite and FTS5 index with search, timeline, and recall tools; no API key required.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "claude-mem@17.18.1",
+    "mcp"
+  ],
+  "homepage": "https://github.com/thedotmack/claude-mem"
+}
