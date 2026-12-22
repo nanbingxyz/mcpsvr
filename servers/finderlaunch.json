@@ -1,0 +1,11 @@
+{
+  "name": "FinderLaunch",
+  "key": "FinderLaunch",
+  "category": "marketing-and-sales",
+  "description": "Search startup products, read this week's launches, compare launch platforms, and submit a product launch. Free launches go live 30 or more days after submitting. Hosted remote server; reading needs no key, launching needs a free API key.",
+  "url": "https://finderlaunch.com/api/mcp",
+  "headers": {
+    "Authorization": "Bearer {{apiKey@string::Your FinderLaunch API key (starts with fl_) from Settings, API keys, without the Bearer prefix; leave empty to use the read-only tools}}"
+  },
+  "homepage": "https://finderlaunch.com/developers"
+}
