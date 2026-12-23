@@ -1,0 +1,23 @@
+{
+  "name": "Giddh",
+  "key": "Giddh",
+  "category": "finance",
+  "description": "Cloud-based accounting and financial management: documentation search and authenticated Giddh API calls for accounting, invoicing, GST and reports. Hosted server; sign in with OAuth.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://mcp.giddh.com/mcp"
+  ],
+  "homepage": "https://giddh.com/"
+}
+
+
+
+
+
+
+
+
+
+
