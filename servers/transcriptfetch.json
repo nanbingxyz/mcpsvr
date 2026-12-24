@@ -1,0 +1,11 @@
+{
+  "name": "TranscriptFetch",
+  "key": "TranscriptFetch",
+  "category": "media-and-design",
+  "description": "Get timestamped transcripts of YouTube, TikTok and Instagram videos, search videos and channels, list channel and playlist videos, and watch channels for new videos. Uses captions first; get_transcript with ai_fallback: true transcribes the audio of a video without captions. Hosted remote MCP (Streamable HTTP); sign in with OAuth or use a TranscriptFetch API key. 50 free credits at sign-up, then paid plans.",
+  "url": "https://transcriptfetch.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {{apiKey@string::TranscriptFetch API key from https://transcriptfetch.com/docs/mcp, without Bearer prefix}}"
+  },
+  "homepage": "https://transcriptfetch.com/docs/mcp"
+}
