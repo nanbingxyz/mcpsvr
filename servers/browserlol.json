@@ -1,0 +1,13 @@
+{
+  "name": "Browser.lol",
+  "key": "browserlol",
+  "category": "browser-and-desktop",
+  "description": "A real cloud browser for your AI agent: it opens pages, clicks, types and fills in forms in an isolated session while you watch in a live view and take over at any time, for example to sign in. Official hosted server (Streamable HTTP) with OAuth 2.1 sign-in. Browser.lol account required; what an agent can do depends on the plan.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://api.browser.lol/mcp"
+  ],
+  "homepage": "https://browser.lol/en/docs/mcp"
+}
