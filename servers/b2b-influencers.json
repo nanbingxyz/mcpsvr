@@ -1,0 +1,13 @@
+{
+  "name": "B2B Influencers",
+  "key": "B2B Influencers",
+  "category": "marketing-and-sales",
+  "description": "Search B2B creators, newsletters and podcasts by topic. Check past sponsor mentions and published sponsorship rates. Read-only access requires no API key.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://b2binfluencer.marketing/mcp"
+  ],
+  "homepage": "https://b2binfluencer.marketing/for-agents/"
+}
