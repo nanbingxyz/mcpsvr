@@ -1,0 +1,15 @@
+{
+  "name": "Telegraph",
+  "key": "Telegraph",
+  "category": "web-search",
+  "description": "Outside intelligence on demand: one plain-language ask returns live data, research or a check (prices, weather, web, news and academic search, security and sanctions checks, code review) from providers ranked by measured performance, with who answered and what it cost. Paid per answer from an Anjoman API key; browse tools are free.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@telegraphprotocol/telegraph-protocol-mcp@latest"
+  ],
+  "env": {
+    "TELEGRAPH_API_KEY": "{{apiKey@string::Anjoman API key (starts with anjoman_), from https://anjoman.ai/dashboard/api-keys}}"
+  },
+  "homepage": "https://anjoman.ai/dashboard/integrations"
+}
