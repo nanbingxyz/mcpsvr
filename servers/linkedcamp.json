@@ -1,0 +1,13 @@
+{
+  "name": "LinkedCamp",
+  "key": "LinkedCamp",
+  "category": "marketing-and-sales",
+  "description": "LinkedIn and email outreach from your AI assistant. Build and manage campaigns and sequences, manage leads, triage the unified inbox and pull reports. Official hosted remote MCP server (Streamable HTTP); sign in with OAuth 2.1 + PKCE or use an API key. Requires a LinkedCamp Pro or Agency plan.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://mcp.linkedcamp.com/mcp"
+  ],
+  "homepage": "https://docs.linkedcamp.com/mcp/overview"
+}
