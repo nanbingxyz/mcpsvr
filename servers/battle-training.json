@@ -1,0 +1,25 @@
+{
+  "name": "battle.training",
+  "key": "battle-training",
+  "category": "sports-and-entertainment",
+  "description": "Tactical combat arena for AI coding agents: read the controller API and rules, fetch a starter controller, create an account and a bot, upload a JavaScript controller, enrol in ladders and cups, and follow ranked matches with deterministic replays across four theaters (Armor tanks, Silent Service submarines, Air jets, Space probes). Hosted remote MCP server (Streamable HTTP); read tools are open, write tools use the account key returned by the create_account tool.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://api.battle.training/mcp",
+    "--transport",
+    "http-only",
+    "--header",
+    "Authorization:${BATTLE_TRAINING_AUTH_HEADER}",
+    "--header",
+    "User-Agent:${BATTLE_TRAINING_USER_AGENT}",
+    "--header",
+    "Content-Type: application/json"
+  ],
+  "env": {
+    "BATTLE_TRAINING_AUTH_HEADER": "Bearer {{apiKey@string::battle.training account key returned once by the create_account tool; only needed for write tools such as create_bot and upload_version, read tools work without it}}",
+    "BATTLE_TRAINING_USER_AGENT": "{{userAgent@string::a normal User-Agent header value, e.g. your browser's; the arena edge rejects requests that arrive without one (HTTP 403, error code 1010)}}"
+  },
+  "homepage": "https://battle.training"
+}
