@@ -1,0 +1,8 @@
+{
+  "name": "BulkPublish",
+  "key": "BulkPublish",
+  "category": "marketing-and-sales",
+  "description": "Schedule and publish social media posts to 15 networks, upload media, read analytics and answer comments from your agent. Hosted remote server; the first connection opens a BulkPublish page that asks for an API key.",
+  "url": "https://mcp.bulkpublish.com/mcp",
+  "homepage": "https://www.bulkpublish.com/integrations/mcp-server/"
+}
