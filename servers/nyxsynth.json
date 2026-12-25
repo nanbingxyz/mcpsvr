@@ -1,0 +1,14 @@
+{
+  "name": "NyxSynth MCP",
+  "key": "NyxSynth",
+  "category": "ai-and-agents",
+  "description": "Zero-dependency Python 3.12 MCP server and HTTP 402 SDK with AI agent spend caps, SQLite WAL crash-safe reservations, post-quantum testnet tools, and a one-call kill switch.",
+  "command": "uvx",
+  "args": [
+    "nyxsynth-mcp"
+  ],
+  "env": {
+    "NYX_WALLET_DB": "{{walletDb@string::Optional path to a SQLite WAL wallet database file for stateful spend-cap and kill-switch tools}}"
+  },
+  "homepage": "https://github.com/NyxSynth/nyxsynth-mcp"
+}
