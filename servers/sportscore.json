@@ -1,0 +1,12 @@
+{
+  "name": "SportScore",
+  "key": "SportScore",
+  "category": "sports-and-entertainment",
+  "description": "Live scores, fixtures, standings, top scorers, player data and knockout brackets for football, basketball, cricket and tennis. Read-only, no API key needed.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "sportscore-mcp"
+  ],
+  "homepage": "https://github.com/Backspace-me/sportscore-mcp"
+}
