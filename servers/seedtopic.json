@@ -1,0 +1,14 @@
+{
+  "name": "SeedTopic",
+  "key": "SeedTopic",
+  "category": "marketing-and-sales",
+  "description": "MIT-licensed zero-dependency Python 3.10+ MCP server for subreddit rule pre-checking, compliance-checked Reddit post, comment, and OP-reply scheduling, and logged-out visibility verification. Includes an offline --demo mode with 7 tools (zero API key, zero network calls); live publishing uses prepaid SeedTopic Customer API v1 credits.",
+  "command": "uvx",
+  "args": [
+    "--from",
+    "git+https://github.com/Pocketaigc/seedtopic-mcp@refs/tags/v0.2.0",
+    "seedtopic-mcp",
+    "--demo"
+  ],
+  "homepage": "https://seedtopic.com/api-docs?lang=en#mcp"
+}
