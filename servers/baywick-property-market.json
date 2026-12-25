@@ -1,0 +1,13 @@
+{
+  "name": "Baywick Property Market",
+  "key": "Baywick-Property-Market",
+  "category": "data-and-analytics",
+  "description": "Compare recorded house sales across England and Wales postcode districts, check a budget, see South London resale outcomes and explain home estimates. Read-only, no key. Hosted server.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://www.baywick.co.uk/mcp/"
+  ],
+  "homepage": "https://www.baywick.co.uk/developers/mcp/"
+}
