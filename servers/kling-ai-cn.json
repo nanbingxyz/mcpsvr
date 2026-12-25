@@ -1,0 +1,15 @@
+{
+  "name": "Kling AI (China Mainland / 可灵 AI)",
+  "key": "Kling AI CN",
+  "category": "media-and-design",
+  "description": "Official Kling AI China Mainland Remote MCP server (https://klingai.com/mcp/plugin) for text-to-video, image-to-video (可灵 4.5 Preview), omni-reference, draft-to-final video, Image 4.0, and Audio 1.0. Hosted Streamable HTTP server; sign in with OAuth 2.1 (no static API key required).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://klingai.com/mcp/plugin",
+    "--transport",
+    "http-only"
+  ],
+  "homepage": "https://klingai.com/app/mcp/guide"
+}
