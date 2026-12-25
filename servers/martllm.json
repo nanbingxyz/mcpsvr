@@ -1,0 +1,13 @@
+{
+  "name": "MartLLM",
+  "key": "MartLLM",
+  "category": "media-and-design",
+  "description": "Make videos, pictures, music and speech from one MartLLM account: list models with their prices, price a request for free before it runs (quote), generate and edit images, start text- or image-to-video and music jobs and wait for the files, text to speech, and check your balance. Hosted Streamable HTTP server; sign in with OAuth in the browser (no key to paste) or send a MartLLM API key to https://api.martllm.com/mcp. Paid from the account's prepaid balance; failed requests cost nothing.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://api.martllm.com/mcp/connect"
+  ],
+  "homepage": "https://martllm.com/docs/mcp?ref=agent:mcpsvr"
+}
