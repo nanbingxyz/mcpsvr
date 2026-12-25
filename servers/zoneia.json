@@ -1,0 +1,13 @@
+{
+  "name": "ZoneIA",
+  "key": "zoneia",
+  "category": "knowledge-and-documents",
+  "description": "Search a French-language directory of 480+ AI tools, prompts, articles and glossary terms, then read a tool's full page with its dated prices and their sources. Hosted, read-only server (Streamable HTTP), no account or API key. Content is in French.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://zoneia.fr/mcp"
+  ],
+  "homepage": "https://zoneia.fr/"
+}
