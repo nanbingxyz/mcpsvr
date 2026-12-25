@@ -1,0 +1,15 @@
+{
+  "name": "FeedMCP",
+  "key": "FeedMCP",
+  "category": "marketing-and-sales",
+  "description": "Read-only public data from 21 social platforms: Xiaohongshu, Douyin, WeChat Official Accounts, Weibo, Bilibili, Zhihu and Kuaishou, as well as TikTok, YouTube, X, Instagram and Reddit. Search posts, read comments, check creators and follow trending lists. Finding an endpoint and checking its price are free; data calls are billed one by one, and sign-up comes with $0.10 of trial credit.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@feedmcp/mcp"
+  ],
+  "env": {
+    "FEEDMCP_API_KEY": "{{apiKey@string::FeedMCP API key from https://feedmcp.com/console/keys/}}"
+  },
+  "homepage": "https://feedmcp.com/docs/mcp/"
+}
