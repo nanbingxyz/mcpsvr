@@ -1,0 +1,15 @@
+{
+  "name": "Kling AI (Global)",
+  "key": "Kling AI",
+  "category": "media-and-design",
+  "description": "Official Kling AI Remote MCP server (Global: https://kling.ai/mcp/plugin) for text-to-video, image-to-video (Kling 4.5 Preview), multi-element reference, draft-to-final video, Image 4.0 generation/editing, and Audio 1.0 synthesis. Hosted Streamable HTTP server; sign in with OAuth 2.1 (no static API key required).",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://kling.ai/mcp/plugin",
+    "--transport",
+    "http-only"
+  ],
+  "homepage": "https://kling.ai/app/mcp/guide"
+}
