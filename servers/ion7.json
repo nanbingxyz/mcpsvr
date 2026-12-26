@@ -1,0 +1,8 @@
+{
+  "name": "ion7",
+  "key": "ion7",
+  "category": "cloud-and-devops",
+  "description": "Build, preview, and deploy full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps from your AI assistant. Inspect runtimes and projects, create or duplicate apps, steer builds, approve plans, ask read-only codebase questions, check previews, and publish live URLs. Hosted Streamable HTTP MCP with OAuth 2.1 (DCR + PKCE). Free to start (no card, lighter models); Basic $20/mo, Creator $49/mo, Pro $99/mo; subscriber top-ups from $5.",
+  "url": "https://ion7.com/mcp",
+  "homepage": "https://ion7.com/connect"
+}
