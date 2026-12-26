@@ -1,0 +1,8 @@
+{
+  "name": "TuneSizzle",
+  "key": "tunesizzle",
+  "category": "media-and-design",
+  "description": "Turn text prompts into AI-produced songs and music videos with TuneSizzle. Search the public song catalog, read lyrics and style tags, browse your library, toggle track visibility, check generation jobs, and retrieve release packages. Hosted Streamable HTTP MCP with OAuth 2.1 (DCR + PKCE). 100 free credits on signup (no card, 2 song versions with art and reel); $1/song (50 credits), non-expiring packs, optional monthly plans.",
+  "url": "https://tunesizzle.com/mcp",
+  "homepage": "https://tunesizzle.com/connect"
+}
