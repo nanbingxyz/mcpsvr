@@ -1,0 +1,8 @@
+{
+  "name": "RPG AI Selfie",
+  "key": "rpg-ai-selfie",
+  "category": "media-and-design",
+  "description": "Create face-locked fantasy RPG portraits from selfies in chat. Browse character races, classes, scenes, and poses, manage selfie pools, generate custom portrait orders, and check job statuses and signed output links. Hosted Streamable HTTP MCP with OAuth 2.1 (DCR + PKCE). One-time gold packs ($19/$49/$99, never expire); optional Keeper $6.99/mo or Pro $99.99/mo (card-required 3-day Keeper trial may apply, includes no gold).",
+  "url": "https://rpgaiselfie.com/mcp",
+  "homepage": "https://rpgaiselfie.com/connect"
+}
