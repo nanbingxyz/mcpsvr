@@ -1,0 +1,9 @@
+{
+  "name": "StatementDrop Bank Statement MCP",
+  "key": "statementdrop-mcp",
+  "category": "finance",
+  "description": "Local, zero-upload MCP server and Agent Skill to parse, convert, and reconcile CSV, OFX, QFX, QBO, and QIF bank statements with exact balance checks.",
+  "command": "npx",
+  "args": ["-y", "statementdrop-mcp"],
+  "homepage": "https://statementdrop.com/"
+}
