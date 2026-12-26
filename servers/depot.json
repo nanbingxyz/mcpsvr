@@ -1,0 +1,13 @@
+{
+  "name": "Depot",
+  "key": "Depot",
+  "category": "cloud-and-devops",
+  "description": "Investigate failed CI runs and container builds, read their logs, compare usage and search the Depot docs. Official hosted server; sign in with your Depot account (OAuth). Some tools make changes, such as retrying CI runs.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://mcp.depot.dev/mcp"
+  ],
+  "homepage": "https://depot.dev/docs/mcp"
+}
