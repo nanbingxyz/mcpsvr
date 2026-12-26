@@ -1,0 +1,12 @@
+{
+  "name": "Carbium",
+  "key": "Carbium",
+  "category": "blockchain",
+  "description": "Solana RPC reads, swap quotes, token data, and unsigned swap and DCA transactions for your own wallet. Holds no wallet key and signs nothing. Works without an API key, with quotes and RPC at 30 calls a minute; DAS and the other RPC methods need a free key in CARBIUM_KEY.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@carbium/mcp"
+  ],
+  "homepage": "https://carbium.sh/sdk/mcp"
+}
