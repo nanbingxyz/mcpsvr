@@ -1,0 +1,8 @@
+{
+  "name": "GridRocket Relay",
+  "key": "gridrocket-relay",
+  "category": "developer-tools",
+  "description": "Connect AI coding assistants to local Windows Delphi or Free Pascal compilers over a remote relay. List paired relays, check online compiler versions and target platforms, upload project source zips, trigger builds, inspect diagnostics, and retrieve compiled artifacts. Hosted Streamable HTTP MCP with OAuth 2.1 (DCR + PKCE) or Bearer tool token. Requires own Windows Delphi/FPC license and paired connector; $9.99/mo standalone (1,000 compiles/mo) or included with paid GridRocket servers.",
+  "url": "https://gridrocket.dev/mcp/relay",
+  "homepage": "https://gridrocket.dev/relay"
+}
