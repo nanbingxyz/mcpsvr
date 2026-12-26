@@ -1,0 +1,13 @@
+{
+  "name": "HypePaper",
+  "key": "HypePaper",
+  "category": "science-and-health",
+  "description": "Search machine learning papers, look up which method leads a benchmark, read results from papers' tables, find code and follow citations. Hosted server; sign in with OAuth. Free plan with monthly credits.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://api.hypepaper.app/api/v1/mcp/oauth"
+  ],
+  "homepage": "https://hypepaper.app/docs/mcp?utm_source=mcpsvr&utm_medium=directory&utm_campaign=mcp"
+}
