@@ -1,0 +1,11 @@
+{
+  "name": "OddsSocket",
+  "key": "OddsSocket",
+  "category": "sports-and-entertainment",
+  "description": "Sports odds from 765 bookmakers in 54 countries for AI assistants: list bookmakers and sports, find events, read current prices, compare odds across bookmakers and look for arbitrage. Hosted Streamable HTTP MCP. Listing bookmakers and sports needs no key; the other tools need an OddsSocket API key. Free plan available.",
+  "url": "https://api.oddssocket.com/mcp",
+  "headers": {
+    "Authorization": "Bearer {{apiKey@string::OddsSocket API key, without the Bearer prefix}}"
+  },
+  "homepage": "https://oddssocket.com/docs/mcp/"
+}
