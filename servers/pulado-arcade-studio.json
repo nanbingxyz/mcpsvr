@@ -1,0 +1,8 @@
+{
+  "name": "Pulado Arcade Studio",
+  "key": "pulado-arcade-studio",
+  "category": "sports-and-entertainment",
+  "description": "Design, customize, and publish HTML5 browser arcade games from your AI assistant (35 MCP tools). Browse games, apply templates, edit player, enemy, level, power-up, and mod specs, wire sprites and music, play-test drafts, and publish pulado.app links. Hosted Streamable HTTP MCP with OAuth 2.1 (DCR + PKCE). Free tier (first game free, unlock more via real players, 5 AI edits/day; BYO OpenAI key option); founding plans from $10/mo (500 credits), Creator $49/mo, Pro $99/mo.",
+  "url": "https://www.pulado.com/mcp",
+  "homepage": "https://www.pulado.com/connect"
+}
