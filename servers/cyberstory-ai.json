@@ -1,0 +1,8 @@
+{
+  "name": "CyberStory AI",
+  "key": "cyberstory-ai",
+  "category": "sports-and-entertainment",
+  "description": "Browse and author interactive CyberStory fiction from your AI assistant. Search published stories and reading adventures, create, inspect, and revise story drafts, choose cover and scene art styles, and submit stories for review. Hosted Streamable HTTP MCP with OAuth 2.1 (DCR + PKCE). Free tier for browsing and daily-limited drafts; one-time credit top-ups from $2.99 (1,000 credits $9.99) or monthly plans (Adventurer $49.99/mo, Pro $99.99/mo founding).",
+  "url": "https://cyberstory.ai/mcp",
+  "homepage": "https://cyberstory.ai/connect"
+}
