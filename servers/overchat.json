@@ -1,0 +1,8 @@
+{
+  "name": "Overchat",
+  "key": "Overchat",
+  "category": "media-and-design",
+  "description": "Hosted remote MCP server for generating and editing images and videos with 60 AI models, including GPT Image 2.6, Nano Banana 3, Seedance 2.6 and Kling 4.0. Sign in with an Overchat account over OAuth. Works on every plan, including Free; images and videos use Overchat credits.",
+  "url": "https://api.overchat.ai/mcp",
+  "homepage": "https://overchat.ai/mcp"
+}
