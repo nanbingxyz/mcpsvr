@@ -1,0 +1,13 @@
+{
+  "name": "Wellness Project",
+  "key": "Wellness Project",
+  "category": "science-and-health",
+  "description": "Review sleep and recovery trends, track nutrition, and log meals and workouts. Sign in with your Wellness Project account via OAuth.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://wellnessproject.ai/api/mcp"
+  ],
+  "homepage": "https://github.com/turnnoblindeye/wellness-project-mcp"
+}
