@@ -1,0 +1,13 @@
+{
+  "name": "Warmr",
+  "key": "Warmr",
+  "category": "marketing-and-sales",
+  "description": "Draft, schedule and publish posts on Instagram, TikTok, LinkedIn and YouTube Shorts, read the calendar and statistics, and answer Instagram comments. Hosted remote server, OAuth sign-in with a Warmr account; the free plan covers 12 posts a month per network.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://warmr.pt-pro.ch/app/mcp"
+  ],
+  "homepage": "https://warmr.pt-pro.ch/en/ai-assistant"
+}
