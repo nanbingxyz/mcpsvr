@@ -1,0 +1,13 @@
+{
+  "name": "APIMaster MCP",
+  "key": "APIMaster",
+  "category": "media-and-design",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://apimaster.ai/mcp"
+  ],
+  "description": "List available models, generate images and videos and retrieve jobs by task ID. The hosted server uses OAuth. Generation uses APIMaster balance.",
+  "homepage": "https://apimaster.ai/mcp/setup"
+}
