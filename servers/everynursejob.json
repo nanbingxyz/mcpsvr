@@ -1,0 +1,13 @@
+{
+  "name": "EveryNurseJob",
+  "key": "EveryNurseJob",
+  "category": "jobs-and-recruiting",
+  "description": "Search US nursing and healthcare jobs from employers' career sites by specialty, pay, shift, distance, license, and new-grad eligibility. Public hosted read-only Streamable HTTP server with no authentication required.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://everynursejob.com/mcp"
+  ],
+  "homepage": "https://everynursejob.com/api-docs/"
+}
