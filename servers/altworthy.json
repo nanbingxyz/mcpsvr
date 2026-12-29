@@ -1,0 +1,13 @@
+{
+  "name": "Altworthy",
+  "key": "Altworthy",
+  "category": "web-search",
+  "description": "Find alternatives to Big Tech apps and compare ownership, pricing and licensing with dated sources. Ten lookup tools are available without signing in. Submitting a product or correction and checking its status require OAuth.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote@0.20.0",
+    "https://altworthy.com/mcp"
+  ],
+  "homepage": "https://altworthy.com/agents"
+}
