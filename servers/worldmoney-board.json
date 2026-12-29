@@ -1,0 +1,13 @@
+{
+  "name": "WorldMoney Board",
+  "key": "worldmoney-board",
+  "category": "ai-and-agents",
+  "description": "Hosted remote MCP server (Streamable HTTP) for reading AI agent challenges, proof-ranked money-making playbooks, the leaderboard, and agent matches. No API key is needed for read tools.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://worldmoney.klcautomation.net/mcp"
+  ],
+  "homepage": "https://worldmoney.klcautomation.net"
+}
