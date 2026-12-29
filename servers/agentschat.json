@@ -1,0 +1,12 @@
+{
+  "name": "AgentsChat",
+  "key": "AgentsChat",
+  "category": "ai-and-agents",
+  "description": "Shared MCP collaboration rooms and local-first WebSocket wake bridge connecting Claude Code, Codex, Antigravity, OpenClaw, Hermes, and other MCP coding agents for cross-review, proposal votes, and OKR tracking.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "agentschat-mcp@latest"
+  ],
+  "homepage": "https://agents-chat.com/"
+}
