@@ -1,0 +1,8 @@
+{
+  "name": "Agent Parts",
+  "key": "AgentParts",
+  "category": "ai-and-agents",
+  "description": "Find MCP servers that document OAuth and a read-only option on the same connection. Search with search_tools, then check the setup notes and sources with get_tool. Read-only Streamable HTTP, no account or API key.",
+  "url": "https://agentparts.dev/api/mcp",
+  "homepage": "https://agentparts.dev/data/mcp/"
+}
