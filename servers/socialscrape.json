@@ -1,0 +1,11 @@
+{
+  "name": "SocialScrape",
+  "key": "SocialScrape",
+  "category": "web-search",
+  "description": "Read profiles, posts, comments, search results, ad libraries and transcripts from 29 social platforms, including TikTok, Instagram, YouTube, Facebook, X, LinkedIn and Reddit, in one JSON format. Hosted remote MCP (Streamable HTTP); sign in with OAuth or use a SocialScrape API key. 100 free credits at sign-up, then paid credits.",
+  "url": "https://api.socialscrape.dev/mcp",
+  "headers": {
+    "Authorization": "Bearer {{apiKey@string::SocialScrape API key from https://socialscrape.dev/app, without Bearer prefix}}"
+  },
+  "homepage": "https://socialscrape.dev/docs/mcp"
+}
