@@ -1,0 +1,13 @@
+{
+  "name": "Frontrunner Jobs",
+  "key": "FrontrunnerJobs",
+  "category": "jobs-and-recruiting",
+  "description": "Search 170,000+ open jobs worldwide by role, place, pay and remote status, and read full postings through the hosted MCP server. Free to search, no API key.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://jobsfrontrunner.com/mcp"
+  ],
+  "homepage": "https://jobsfrontrunner.com/claude"
+}
