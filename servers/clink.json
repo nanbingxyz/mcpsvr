@@ -1,0 +1,13 @@
+{
+  "name": "Clink",
+  "key": "Clink",
+  "category": "commerce-and-logistics",
+  "description": "Agentic Commerce Layer for personal and work AI agents: discover products from supported merchants, complete purchases within user-approved spending limits, and check orders, powered by Visa Intelligent Commerce and Mastercard Agent Pay. Hosted remote MCP server (Streamable HTTP) at https://api.clink.ai/mcp.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote",
+    "https://api.clink.ai/mcp"
+  ],
+  "homepage": "https://clink.ai"
+}
