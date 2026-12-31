@@ -1,0 +1,13 @@
+{
+  "name": "The Jobs API",
+  "key": "thejobsapi",
+  "category": "jobs-and-recruiting",
+  "description": "Search jobs, suggest cities and look up postings by ID. Try a daily US sample without a key.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "--package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz",
+    "thejobsapi-mcp"
+  ],
+  "homepage": "https://thejobsapi.com/docs/mcp"
+}
