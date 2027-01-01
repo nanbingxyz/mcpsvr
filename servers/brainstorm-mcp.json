@@ -1,0 +1,12 @@
+{
+  "name": "Brainstorm",
+  "key": "Brainstorm-MCP",
+  "category": "ai-and-agents",
+  "description": "Multi-round brainstorming debates between models (GPT, Gemini, DeepSeek, Claude, local Ollama) from inside your editor: they critique each other's answers across rounds, then you get a recommendation, key tradeoffs, and the strongest disagreement. Hosted mode needs zero API keys.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "brainstorm-mcp"
+  ],
+  "homepage": "https://github.com/spranab/brainstorm-mcp"
+}
