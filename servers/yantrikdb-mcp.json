@@ -1,0 +1,11 @@
+{
+  "name": "YantrikDB",
+  "key": "YantrikDB-MCP",
+  "category": "ai-and-agents",
+  "description": "Persistent cognitive memory MCP server for AI agents: remember, recall, and contradiction detection across sessions, backed by the YantrikDB engine. Core record/recall path makes no network or LLM calls.",
+  "command": "uvx",
+  "args": [
+    "yantrikdb-mcp"
+  ],
+  "homepage": "https://yantrikdb.com"
+}
