@@ -1,0 +1,15 @@
+{
+  "name": "Saga",
+  "key": "Saga-MCP",
+  "category": "productivity",
+  "description": "Jira-like project tracker that lives inside the agent loop: projects, epics, tasks and subtasks with dependency auto-blocking, threaded comments, templates and activity logs, backed by a local SQLite file.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "saga-mcp"
+  ],
+  "env": {
+    "DB_PATH": "{{dbPath@string::absolute path to the project's tracker database file, e.g. /absolute/path/to/project/.tracker.db}}"
+  },
+  "homepage": "https://github.com/spranab/saga-mcp"
+}
