@@ -1,0 +1,15 @@
+{
+  "name": "lxmone.xyz",
+  "key": "lxmone",
+  "category": "media-and-design",
+  "description": "AI video, image, and audio generation plus live USD model catalog and pricing via lxmone.xyz. Supports live models including seedance-2.6-flash, kling-4.5-preview, pixverse-v7, happywan, wan3.0-video-s, gpt-image-2.6, seedream-5.5, nano-banana-3, and seed-tts-3.0. Catalog, pricing, and workflow tools require no API key; generation uses LXMONE_API_KEY. Also hosted via Streamable HTTP at https://lxmone.xyz/mcp.",
+  "command": "npx",
+  "args": [
+    "-y",
+    "lxmone-mcp-server"
+  ],
+  "env": {
+    "LXMONE_API_KEY": "{{apiKey@string::Optional for catalog, pricing, and workflow tools; required for billable video, image, and audio generation (get a pay-as-you-go key at https://lxmone.xyz/register)}}"
+  },
+  "homepage": "https://lxmone.xyz/docs/"
+}
